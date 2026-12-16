@@ -1,0 +1,53 @@
+# Athenous Claude Skills
+
+Five free marketing skills for Claude. Each skill is a workflow Claude can follow without an Athenous account. Connecting Athenous through MCP is optional and is documented on [athenous.io](https://athenous.io/integrations/mcp/claude/).
+
+These packages follow the [Agent Skills specification](https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx): a directory whose name matches the `name` field in `SKILL.md`, packaged as a ZIP with that directory at the top level.
+
+Version 1.0.1. Versioned `v1.0.0` URLs remain immutable for earlier downloads.
+
+## Packages
+
+| Skill | Directory | Versioned download |
+| --- | --- | --- |
+| Marketing Strategist | `athenous-marketing-strategist/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-marketing-strategist.zip |
+| SEO Strategist | `athenous-seo-strategist/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-seo-strategist.zip |
+| Social Media Manager | `athenous-social-media-manager/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-social-media-manager.zip |
+| Ads Strategist | `athenous-ads-strategist/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-ads-strategist.zip |
+| Agency Growth | `athenous-agency-growth/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-agency-growth.zip |
+
+The same bytes are also published at `https://athenous.io/claude-skills/downloads/<package>.zip` for the current release. A versioned URL does not change after it is published.
+
+Landing pages:
+
+- https://athenous.io/claude-skills/
+- https://athenous.io/claude-skills/marketing-strategist/
+- https://athenous.io/claude-skills/seo-strategist/
+- https://athenous.io/claude-skills/social-media-manager/
+- https://athenous.io/claude-skills/ads-strategist/
+- https://athenous.io/claude-skills/agency-growth/
+
+## Install in Claude
+
+Checked against Claude’s help center on 16 December 2026 ([Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [How to create custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)).
+
+1. Download the ZIP for one skill. No Athenous account is required.
+2. Open [Claude](https://claude.ai).
+3. Go to Settings → Capabilities and turn on Code execution and file creation (also labeled Create and edit files). On Team and Enterprise, an owner enables code execution and Skills under Organization settings → Plugins & skills → Policy.
+4. Open Plugins in the sidebar, or go to [claude.ai/plugins](https://claude.ai/plugins). Choose Add, then Upload plugin, and select the ZIP. If the sidebar still says Customize, open Customize → Skills, choose +, then Upload a skill.
+5. Check **Your plugins** for the skill. Enable it if needed, then choose **Try in chat**.
+6. Try a prompt from the skill’s landing page, or type `/` and select the skill.
+
+The skill `name` must match the folder inside the ZIP. Do not rename the folder.
+
+## What a skill does not do
+
+A skill plans, drafts, and critiques from the brief you give it. It does not publish, launch ads, change budgets, crawl websites, or report live rankings. Supported account actions through Claude require an Athenous MCP connection and an eligible plan. Review and approve publishing and campaign changes in the Athenous web app.
+
+## License
+
+© 2026 Athenous. The five `SKILL.md` files are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the instructions, including commercially. See [LICENSE](LICENSE) for scope and terms. This license does not grant access to Athenous services.
+
+Example attribution for a modified skill (replace the example change with your own):
+
+> Adapted from [SEO Strategist](https://github.com/Athenous/claude-skills/tree/main/athenous-seo-strategist), © 2026 Athenous, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: translated the prompts into French.
