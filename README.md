@@ -4,9 +4,30 @@ Five free marketing skills for Claude. Each skill is a workflow Claude can follo
 
 These packages follow the [Agent Skills specification](https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx): a directory whose name matches the `name` field in `SKILL.md`, packaged as a ZIP with that directory at the top level.
 
-Version 1.0.1. Versioned `v1.0.0` URLs remain immutable for earlier downloads.
+The five standalone packages are version 1.0.1. Versioned `v1.0.0` URLs remain immutable for earlier downloads.
 
-## Packages
+## Install everything as a plugin
+
+The `athenous` plugin contains the five standalone skills, five skills for a connected workspace, and the Athenous MCP connection. In Claude Code:
+
+```bash
+/plugin marketplace add Athenous/claude-skills
+/plugin install athenous@athenous
+```
+
+| Connected skill | Ask for |
+| --- | --- |
+| `athenous-weekly-plan` | "What should we post next week?" |
+| `athenous-launch-kit` | "Announce this on LinkedIn, X and Instagram." |
+| `athenous-performance-recap` | "How did our posts do this week?" |
+| `athenous-campaign-check` | "Check our active ad campaigns." |
+| `athenous-core` | Shared rules the other four follow |
+
+To use your workspace, sign in to Athenous when Claude asks (`/mcp` in Claude Code). There is no API key to set. Connecting needs a Starter, Pro, Agency or Enterprise plan. Free accounts cannot connect, and the five standalone skills work without connecting.
+
+**What is shared:** when you connect, Claude can read the workspace you choose at sign-in, including posts, campaigns, connected accounts, synced analytics and brand voice. If you approve write access, it can save new drafts after you confirm each preview. The plugin runs no scripts and contacts no server other than `mcp.athenous.io` and the Athenous sign-in. See the [privacy policy](https://athenous.io/privacy-policy/).
+
+## Standalone packages
 
 | Skill | Directory | Versioned download |
 | --- | --- | --- |
@@ -46,7 +67,7 @@ A skill plans, drafts, and critiques from the brief you give it. It does not pub
 
 ## License
 
-© 2026 Athenous. The five `SKILL.md` files are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the instructions, including commercially. See [LICENSE](LICENSE) for scope and terms. This license does not grant access to Athenous services.
+© 2026 Athenous. The ten `SKILL.md` files are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the instructions, including commercially. See [LICENSE](LICENSE) for scope and terms. This license does not grant access to Athenous services.
 
 Example attribution for a modified skill (replace the example change with your own):
 
