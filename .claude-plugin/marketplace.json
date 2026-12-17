@@ -1,0 +1,17 @@
+{
+  "name": "athenous",
+  "owner": {
+    "name": "Athenous"
+  },
+  "metadata": {
+    "description": "Marketing skills for Claude from Athenous."
+  },
+  "plugins": [
+    {
+      "name": "athenous",
+      "source": "./",
+      "description": "Plan marketing in Claude, then read your Athenous workspace, save approved post drafts, and recap performance.",
+      "category": "marketing"
+    }
+  ]
+}
