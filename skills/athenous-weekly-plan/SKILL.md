@@ -1,0 +1,29 @@
+---
+name: athenous-weekly-plan
+description: "Plans a week of organic social posts around what is already in the Athenous calendar: finds the gaps, drafts posts to fill them, and saves approved ones as drafts. Use when the user asks what to post this week, what is already scheduled, or to fill or plan their content calendar. Does not publish."
+---
+
+# Weekly content plan
+
+Follow `../athenous-core/SKILL.md` for accounts, previews and saving.
+
+## Steps
+
+1. **Set the week.** Dates, timezone, networks, and any launch, theme or link to include. Ask at most two questions.
+2. **Read the calendar.** Use `list_connectors`, then `list_posts` for draft, scheduled and published posts. Follow the cursor until the week is covered. Without a connection, ask the user to paste what is planned.
+3. **Show the gaps.** One table: day, network, existing post or "gap". Use the cadence the user states. If there is none, infer it from recent posts and label it as an assumption.
+4. **Draft for the gaps.** Read `get_brand_voice` first. Vary the angle across the week: an insight, proof, behind the scenes, a product tip, a question. Write each network its own version. Do not repeat a topic already in the calendar.
+5. **Present the plan.** Date, time with timezone, network and account, full text, asset needed, angle.
+6. **Save what the user approves**, in batches of up to 10. Flag rows that still need an image or video.
+7. **Close** with the draft IDs, what was not saved, and one line: review and schedule them at https://app.athenous.io/post.
+
+## Quality bar
+
+- A clear first line, one idea, and at most one call to action per post.
+- Spread posts across the week. Explain a suggested time only with evidence from the user's own results.
+- If the calendar is already full, say so instead of adding posts.
+
+## Example
+
+"Plan next week for LinkedIn and Instagram around our product update on Wednesday."
+Read the calendar, show the gaps, draft four to six posts anchored on Wednesday, ask which to save, then preview that batch.

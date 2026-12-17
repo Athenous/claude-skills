@@ -7,7 +7,7 @@ Changes to these skills should stay evidence-led. Do not add invented metrics, t
 - The directory name, the `name` field, and the ZIP root folder must be identical.
 - `name` is lowercase letters, numbers, and single hyphens. It cannot contain `claude` or `anthropic`.
 - `description` is third person, at most 1024 characters, and says what the skill does and when to use it.
-- `metadata.version` is the package version. Bump it in `CHANGELOG.md` when instructions change.
+- `metadata.version` is the package version. Bump it in `CHANGELOG.md` when instructions change. Skills in `skills/` follow the plugin version in `.claude-plugin/plugin.json` instead.
 - Do not add scripts or extra files unless the workflow cannot be followed from `SKILL.md` alone.
 - Only contribute instructions you have the right to share under [CC BY 4.0](LICENSE). Identify third-party sources and preserve any required attribution.
 

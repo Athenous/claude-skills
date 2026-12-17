@@ -1,5 +1,12 @@
 # Changelog
 
+## Plugin 1.1.0 — unreleased
+
+- Added the `athenous` plugin: the five standalone skills plus weekly plan, launch kit, performance recap and campaign check for a connected workspace.
+- The plugin connects to Athenous with OAuth. It does not use an API key.
+- Licensed the five connected-workspace skills under [CC BY 4.0](LICENSE).
+- The five standalone `SKILL.md` files and their 1.0.1 ZIPs are unchanged.
+
 ## 1.0.1 — 2026-12-16
 
 - Clarified what each Skill can do from a brief and when an optional Athenous connection is useful.
