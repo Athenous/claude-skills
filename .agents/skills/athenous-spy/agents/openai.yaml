@@ -1,0 +1,4 @@
+interface:
+  display_name: "Athenous Spy"
+  short_description: "Read competitor pages without invented metrics"
+  default_prompt: "Use $athenous-spy to analyze this competitor landing page."

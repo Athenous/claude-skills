@@ -1,10 +1,10 @@
 # Athenous Claude Skills
 
-Free marketing skills for Claude. Each skill is a workflow Claude can follow without an Athenous account. Connecting Athenous through MCP is optional and is documented on [athenous.io](https://athenous.io/integrations/mcp/claude/). Athenous Spy 1.0.2 also installs in Cursor, ChatGPT, and Gemini from the same `SKILL.md`.
+Free marketing skills for Claude. Each skill is a workflow Claude can follow without an Athenous account. Connecting Athenous through MCP is optional and is documented on [athenous.io](https://athenous.io/integrations/mcp/claude/). Athenous Spy 1.0.3 also installs in Cursor, ChatGPT, and Gemini from the same `SKILL.md`. ChatGPT web uploads a plugin ZIP.
 
 These packages follow the [Agent Skills specification](https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx): a directory whose name matches the `name` field in `SKILL.md`, packaged as a ZIP with that directory at the top level.
 
-The five original standalone packages are version 1.0.1. Versioned `v1.0.0` URLs remain immutable for earlier downloads. Athenous Spy 1.0.2 uses the same `SKILL.md` in Claude, Cursor, ChatGPT, and Gemini. The earlier Spy `v1.0.1` ZIP stays unchanged.
+The five original standalone packages are version 1.0.1. Versioned `v1.0.0` URLs remain immutable for earlier downloads. Athenous Spy 1.0.3 uses the same `SKILL.md` in Claude, Cursor, ChatGPT, and Gemini. The earlier Spy `v1.0.1` and `v1.0.2` ZIPs stay unchanged.
 
 ## Install everything as a plugin
 
@@ -37,7 +37,7 @@ To use your workspace, sign in to Athenous when Claude asks (`/mcp` in Claude Co
 | Social Media Manager | `athenous-social-media-manager/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-social-media-manager.zip |
 | Ads Strategist | `athenous-ads-strategist/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-ads-strategist.zip |
 | Agency Growth | `athenous-agency-growth/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-agency-growth.zip |
-| Athenous Spy | `athenous-spy/` | https://athenous.io/claude-skills/downloads/v1.0.2/athenous-spy.zip |
+| Athenous Spy | `athenous-spy/` | https://athenous.io/claude-skills/downloads/v1.0.3/athenous-spy.zip |
 
 The same bytes are also published at `https://athenous.io/claude-skills/downloads/<package>.zip` for the current release. A versioned URL does not change after it is published.
 
@@ -70,9 +70,9 @@ The Spy `SKILL.md` is the same file. Only the install location changes. No Athen
 
 **Cursor.** Unzip `athenous-spy.zip` and copy the `athenous-spy` folder into `.agents/skills/` or `.cursor/skills/` in the project, or into `~/.agents/skills/` for every local project. Type `/` in Agent chat and select `athenous-spy`. Cursor also loads `.claude/skills/`. Official reference: [Agent Skills](https://cursor.com/docs/skills).
 
-**ChatGPT.** On an eligible ChatGPT Business, Enterprise, Healthcare, or Edu workspace, open Plugins → Skills → Add → Upload from your computer, and select the ZIP. Codex can also load the unzipped folder from `.agents/skills/`. Official reference: [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+**ChatGPT.** On ChatGPT web, open Plugins → Add → Upload plugin archive, and select `athenous-spy-chatgpt.zip` from [athenous.io](https://athenous.io/claude-skills/spy/#install). That archive contains `plugin.json` and `skills/athenous-spy/SKILL.md`. If the Skills tab is available, upload `athenous-spy-chatgpt-skill.zip`, which contains `athenous-spy/SKILL.md` and `athenous-spy/agents/openai.yaml`. Codex can also load the unzipped skill folder from `.agents/skills/`. Official references: [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) and [Package your plugin](https://developers.openai.com/plugins/build/plugins).
 
-**Gemini.** In the Gemini app, open Customize → Skills → Create Upload, and upload `SKILL.md` or a ZIP whose main folder contains `SKILL.md`. The Claude/ChatGPT ZIP nests `SKILL.md` under `athenous-spy/`, so Gemini Apps should receive the raw `SKILL.md` or the Gemini ZIP. In Gemini CLI, copy the folder to `.gemini/skills/athenous-spy/` or `.agents/skills/athenous-spy/`, or run `gemini skills install https://github.com/Athenous/claude-skills --path athenous-spy`. Official references: [Gemini Apps skills](https://support.google.com/gemini/answer/17094296) and [Gemini CLI skills](https://geminicli.com/docs/cli/skills/).
+**Gemini.** In the Gemini app, open Customize → Skills → Create Upload, and upload `SKILL.md` or a ZIP whose main folder contains `SKILL.md`. The Claude ZIP nests `SKILL.md` under `athenous-spy/`, so Gemini Apps should receive the raw `SKILL.md` or the Gemini ZIP. In Gemini CLI, copy the folder to `.gemini/skills/athenous-spy/` or `.agents/skills/athenous-spy/`, or run `gemini skills install https://github.com/Athenous/claude-skills --path athenous-spy`. Official references: [Gemini Apps skills](https://support.google.com/gemini/answer/17094296) and [Gemini CLI skills](https://geminicli.com/docs/cli/skills/).
 
 Connecting Athenous is separate. Use the MCP guide for that client: [Cursor](https://athenous.io/integrations/mcp/cursor/), [ChatGPT](https://athenous.io/integrations/mcp/chatgpt/), or the Gemini CLI steps on the [MCP page](https://athenous.io/integrations/mcp/). Free accounts cannot connect hosted MCP.
 
