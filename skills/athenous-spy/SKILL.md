@@ -10,10 +10,10 @@ Follow `../athenous-core/SKILL.md` for access and evidence. This skill reads and
 ## Steps
 
 1. **Set the question.** URL or saved analysis, competitor, and the decision.
-2. **Read what is already saved.** If `spy_list_analyses` is listed, list recent analyses and open one with `spy_get_analysis` when the user names it. If `spy_list_watchlists` is listed, list watchlists and open activity with `spy_get_watchlist_activity` when the user asks what changed.
+2. **Read what is already saved.** If `spy_list_analyses` is listed, list recent analyses and open one with `spy_get_analysis` when the user names it. If `spy_list_watchlists` is listed, list watchlists and open activity with `spy_get_watchlist_activity` when the user asks what changed. If `spy_list_reports` or `spy_compare_analyses` is listed, use those for saved reports and comparisons. If `spy_list_adapters` is listed, report unavailable ad-library adapters as unavailable.
 3. **Analyze a public URL** only when `spy_analyze_url` or `spy_analyze_landing_page` is listed. Pass the URL the user gave. Do not crawl extra pages.
 4. **Report** observed facts, interpretations, recommendations, and limitations as separate lists. Keep spend, ROAS, conversion rate, revenue, targeting, and campaign performance unavailable unless a tool returned them.
-5. **Save only after confirmation.** If the user wants the result kept, call `spy_save_analysis` without a token, show the URL and workspace, wait for explicit approval in a new message, then call again with the returned token. Report only the analysis ID returned. If the user wants a watchlist, call `spy_create_watchlist` the same way.
+5. **Save only after confirmation.** If the user wants the result kept, call `spy_save_analysis` without a token, show the URL and workspace, wait for explicit approval in a new message, then call again with the returned token. Report only the analysis ID returned. If the user wants a watchlist, call `spy_create_watchlist` the same way. If the user wants a report, call `spy_create_report` the same way. Reports stay private until a person shares them in the app.
 6. **Hand over.** Point to https://app.athenous.io/spy for the library. Do not claim a save that returned no ID.
 
 ## Limits

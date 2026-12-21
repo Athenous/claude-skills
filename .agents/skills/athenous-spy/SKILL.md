@@ -4,7 +4,7 @@ description: "Analyzes a public URL or pasted page text as competitive intellige
 compatibility: "Works in Claude, Cursor, ChatGPT, Gemini, and other Agent Skills clients. No Athenous account, API key, or network access is required."
 metadata:
   author: Athenous
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Athenous Spy

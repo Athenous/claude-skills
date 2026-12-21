@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "athenous-spy",
+  "version": "1.0.3",
+  "description": "Analyze a public URL or pasted page text as competitive intelligence. Facts, interpretations, and limitations stay separate.",
+  "author": {
+    "name": "Athenous",
+    "url": "https://athenous.io"
+  },
+  "homepage": "https://athenous.io/claude-skills/spy/",
+  "repository": "https://github.com/Athenous/claude-skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["competitive-intelligence", "marketing", "landing-page"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Athenous Spy",
+        "shortDescription": "Read competitor pages without invented metrics",
+        "longDescription": "Analyze a public URL or pasted page text. Observed facts, interpretations, and unavailable metrics stay separate. The plugin does not invent spend, ROAS, targeting, or conversion rates.",
+        "developerName": "Athenous",
+        "category": "Productivity",
+        "websiteURL": "https://athenous.io/claude-skills/spy/",
+        "privacyPolicyURL": "https://athenous.io/privacy-policy/",
+        "defaultPrompt": [
+          "Analyze this competitor landing page.",
+          "What offer and CTA does this URL use?"
+        ]
+      }
+    }
+  }
+}
