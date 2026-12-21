@@ -37,7 +37,7 @@ To use your workspace, sign in to Athenous when Claude asks (`/mcp` in Claude Co
 | Social Media Manager | `athenous-social-media-manager/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-social-media-manager.zip |
 | Ads Strategist | `athenous-ads-strategist/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-ads-strategist.zip |
 | Agency Growth | `athenous-agency-growth/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-agency-growth.zip |
-| Athenous Spy | `athenous-spy/` | https://athenous.io/claude-skills/downloads/athenous-spy.zip |
+| Athenous Spy | `athenous-spy/` | https://athenous.io/claude-skills/downloads/v1.0.2/athenous-spy.zip |
 
 The same bytes are also published at `https://athenous.io/claude-skills/downloads/<package>.zip` for the current release. A versioned URL does not change after it is published.
 
