@@ -9,8 +9,8 @@ description: "Ground rules for working in a connected Athenous workspace through
 
 Use only the Athenous tools listed in this session, with their exact names and fields. The list depends on the plan and the access the user approved.
 
-- **Read:** workspaces, connected accounts, posts, campaigns, synced analytics, saved brand voice.
-- **Save:** new post drafts, after a preview and a separate confirmation.
+- **Read:** workspaces, connected accounts, posts, campaigns, synced analytics, saved brand voice, saved Spy analyses, Spy watchlists.
+- **Save:** new post drafts, after a preview and a separate confirmation. Spy analysis saves and watchlist creates also need a preview and a separate confirmation.
 - **Not available here:** publishing or queueing a post, launching or editing a campaign, changing a budget. A person does these in the Athenous app. Never say one of them happened.
 
 ## Before acting
