@@ -1,5 +1,11 @@
 # Changelog
 
+## Spy 1.0.3 — 2026-12-21
+
+- Added a ChatGPT plugin ZIP with `plugin.json`, `.codex-plugin/plugin.json`, and `skills/athenous-spy/`.
+- Added `agents/openai.yaml` for ChatGPT skill upload and Codex UI metadata.
+- Left the Spy `v1.0.1` and `v1.0.2` ZIPs unchanged.
+
 ## Spy 1.0.2 — 2026-12-21
 
 - Made the standalone Athenous Spy skill client-neutral so the same `SKILL.md` installs in Claude, Cursor, ChatGPT, and Gemini.
