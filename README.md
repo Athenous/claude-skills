@@ -1,14 +1,14 @@
 # Athenous Claude Skills
 
-Five free marketing skills for Claude. Each skill is a workflow Claude can follow without an Athenous account. Connecting Athenous through MCP is optional and is documented on [athenous.io](https://athenous.io/integrations/mcp/claude/).
+Free marketing skills for Claude. Each skill is a workflow Claude can follow without an Athenous account. Connecting Athenous through MCP is optional and is documented on [athenous.io](https://athenous.io/integrations/mcp/claude/). Athenous Spy 1.0.2 also installs in Cursor, ChatGPT, and Gemini from the same `SKILL.md`.
 
 These packages follow the [Agent Skills specification](https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx): a directory whose name matches the `name` field in `SKILL.md`, packaged as a ZIP with that directory at the top level.
 
-The five standalone packages are version 1.0.1. Versioned `v1.0.0` URLs remain immutable for earlier downloads.
+The five original standalone packages are version 1.0.1. Versioned `v1.0.0` URLs remain immutable for earlier downloads. Athenous Spy 1.0.2 uses the same `SKILL.md` in Claude, Cursor, ChatGPT, and Gemini. The earlier Spy `v1.0.1` ZIP stays unchanged.
 
 ## Install everything as a plugin
 
-The `athenous` plugin contains the five standalone skills, five skills for a connected workspace, and the Athenous MCP connection. In Claude Code:
+The `athenous` plugin contains the standalone skills, the connected-workspace skills, and the Athenous MCP connection. In Claude Code:
 
 ```bash
 /plugin marketplace add Athenous/claude-skills
@@ -21,9 +21,10 @@ The `athenous` plugin contains the five standalone skills, five skills for a con
 | `athenous-launch-kit` | "Announce this on LinkedIn, X and Instagram." |
 | `athenous-performance-recap` | "How did our posts do this week?" |
 | `athenous-campaign-check` | "Check our active ad campaigns." |
-| `athenous-core` | Shared rules the other four follow |
+| `athenous-spy` | "Analyze this competitor landing page." |
+| `athenous-core` | Shared rules the other connected skills follow |
 
-To use your workspace, sign in to Athenous when Claude asks (`/mcp` in Claude Code). There is no API key to set. Connecting needs a Starter, Pro, Agency or Enterprise plan. Free accounts cannot connect, and the five standalone skills work without connecting.
+To use your workspace, sign in to Athenous when Claude asks (`/mcp` in Claude Code). There is no API key to set. Connecting needs a Starter, Pro, Agency or Enterprise plan. Free accounts cannot connect, and the standalone skills work without connecting.
 
 **What is shared:** when you connect, Claude can read the workspace you choose at sign-in, including posts, campaigns, connected accounts, synced analytics and brand voice. If you approve write access, it can save new drafts after you confirm each preview. The plugin runs no scripts and contacts no server other than `mcp.athenous.io` and the Athenous sign-in. See the [privacy policy](https://athenous.io/privacy-policy/).
 
@@ -36,6 +37,7 @@ To use your workspace, sign in to Athenous when Claude asks (`/mcp` in Claude Co
 | Social Media Manager | `athenous-social-media-manager/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-social-media-manager.zip |
 | Ads Strategist | `athenous-ads-strategist/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-ads-strategist.zip |
 | Agency Growth | `athenous-agency-growth/` | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-agency-growth.zip |
+| Athenous Spy | `athenous-spy/` | https://athenous.io/claude-skills/downloads/athenous-spy.zip |
 
 The same bytes are also published at `https://athenous.io/claude-skills/downloads/<package>.zip` for the current release. A versioned URL does not change after it is published.
 
@@ -47,6 +49,7 @@ Landing pages:
 - https://athenous.io/claude-skills/social-media-manager/
 - https://athenous.io/claude-skills/ads-strategist/
 - https://athenous.io/claude-skills/agency-growth/
+- https://athenous.io/claude-skills/spy/
 
 ## Install in Claude
 
@@ -61,13 +64,25 @@ Checked against Claude’s help center on 16 December 2026 ([Use skills in Claud
 
 The skill `name` must match the folder inside the ZIP. Do not rename the folder.
 
+## Install Athenous Spy in Cursor, ChatGPT, and Gemini
+
+The Spy `SKILL.md` is the same file. Only the install location changes. No Athenous account is required.
+
+**Cursor.** Unzip `athenous-spy.zip` and copy the `athenous-spy` folder into `.agents/skills/` or `.cursor/skills/` in the project, or into `~/.agents/skills/` for every local project. Type `/` in Agent chat and select `athenous-spy`. Cursor also loads `.claude/skills/`. Official reference: [Agent Skills](https://cursor.com/docs/skills).
+
+**ChatGPT.** On an eligible ChatGPT Business, Enterprise, Healthcare, or Edu workspace, open Plugins → Skills → Add → Upload from your computer, and select the ZIP. Codex can also load the unzipped folder from `.agents/skills/`. Official reference: [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+
+**Gemini.** In the Gemini app, open Customize → Skills → Create Upload, and upload `SKILL.md` or a ZIP whose main folder contains `SKILL.md`. The Claude/ChatGPT ZIP nests `SKILL.md` under `athenous-spy/`, so Gemini Apps should receive the raw `SKILL.md` or the Gemini ZIP. In Gemini CLI, copy the folder to `.gemini/skills/athenous-spy/` or `.agents/skills/athenous-spy/`, or run `gemini skills install https://github.com/Athenous/claude-skills --path athenous-spy`. Official references: [Gemini Apps skills](https://support.google.com/gemini/answer/17094296) and [Gemini CLI skills](https://geminicli.com/docs/cli/skills/).
+
+Connecting Athenous is separate. Use the MCP guide for that client: [Cursor](https://athenous.io/integrations/mcp/cursor/), [ChatGPT](https://athenous.io/integrations/mcp/chatgpt/), or the Gemini CLI steps on the [MCP page](https://athenous.io/integrations/mcp/). Free accounts cannot connect hosted MCP.
+
 ## What a skill does not do
 
 A skill plans, drafts, and critiques from the brief you give it. It does not publish, launch ads, change budgets, crawl websites, or report live rankings. Supported account actions through Claude require an Athenous MCP connection and an eligible plan. Review and approve publishing and campaign changes in the Athenous web app.
 
 ## License
 
-© 2026 Athenous. The ten `SKILL.md` files are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the instructions, including commercially. See [LICENSE](LICENSE) for scope and terms. This license does not grant access to Athenous services.
+© 2026 Athenous. The twelve `SKILL.md` files are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the instructions, including commercially. See [LICENSE](LICENSE) for scope and terms. This license does not grant access to Athenous services.
 
 Example attribution for a modified skill (replace the example change with your own):
 
