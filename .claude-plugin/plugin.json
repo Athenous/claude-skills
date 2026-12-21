@@ -2,7 +2,7 @@
   "name": "athenous",
   "displayName": "Athenous",
   "version": "1.1.0",
-  "description": "Plan marketing in Claude, then read your Athenous workspace, save approved post drafts, and recap performance. Five skills work without an account.",
+  "description": "Plan marketing in Claude, then read your Athenous workspace, save approved post drafts, recap performance, and review Spy analyses. Six skills work without an account.",
   "author": {
     "name": "Athenous",
     "url": "https://athenous.io"
@@ -16,6 +16,7 @@
     "./athenous-seo-strategist",
     "./athenous-social-media-manager",
     "./athenous-ads-strategist",
-    "./athenous-agency-growth"
+    "./athenous-agency-growth",
+    "./athenous-spy"
   ]
 }
