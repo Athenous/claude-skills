@@ -23,6 +23,18 @@ The `athenous` plugin contains the standalone skills, the connected-workspace sk
 | `athenous-campaign-check` | "Check our active ad campaigns." |
 | `athenous-spy` | "Analyze this competitor landing page." |
 | `athenous-core` | Shared rules the other connected skills follow |
+| `athenous-competitor-research` | "Compare these two competitor pages." |
+| `athenous-ad-intelligence` | "What do these saved ads say?" |
+| `athenous-creative-analysis` | "Which hook repeats in these creatives?" |
+| `athenous-social-media-spy` | "What topics repeat in these posts?" |
+| `athenous-landing-page-analyst` | "Read the offer and CTA on this landing page." |
+| `athenous-competitor-monitoring` | "What changed on this watchlist?" |
+| `athenous-campaign-strategist` | "Draft an original campaign brief from this research." |
+| `athenous-agency-intelligence-report` | "Draft a private client report from saved Spy research." |
+| `athenous-market-research` | "What can we say from these pages, and what is still unknown?" |
+| `athenous-campaign-opportunity` | "Which original angle should we test against our own results?" |
+
+The ten Spy workflow skills work from pasted evidence with no account. When hosted MCP lists a Spy tool, they use that tool. They are not separate downloads, and they do not replace the Athenous Spy 1.0.3 ZIP.
 
 To use your workspace, sign in to Athenous when Claude asks (`/mcp` in Claude Code). There is no API key to set. Connecting needs a Starter, Pro, Agency or Enterprise plan. Free accounts cannot connect, and the standalone skills work without connecting.
 
@@ -82,7 +94,7 @@ A skill plans, drafts, and critiques from the brief you give it. It does not pub
 
 ## License
 
-© 2026 Athenous. The twelve `SKILL.md` files are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the instructions, including commercially. See [LICENSE](LICENSE) for scope and terms. This license does not grant access to Athenous services.
+© 2026 Athenous. The twenty-two `SKILL.md` files are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the instructions, including commercially. See [LICENSE](LICENSE) for scope and terms. This license does not grant access to Athenous services.
 
 Example attribution for a modified skill (replace the example change with your own):
 
