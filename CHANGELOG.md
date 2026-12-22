@@ -18,6 +18,7 @@
 - Added Athenous Spy as a standalone skill and as a connected-workspace skill.
 - The plugin connects to Athenous with OAuth. It does not use an API key.
 - Licensed the connected-workspace skills, including Spy, under [CC BY 4.0](LICENSE).
+- Added ten Spy workflow skills under `skills/`. They work from pasted evidence and are not separate downloads. The Spy 1.0.3 ZIP stays unchanged.
 - The five original standalone `SKILL.md` files and their 1.0.1 ZIPs are unchanged. Spy ZIP and landing pages are Phase 4.
 
 ## 1.0.1 — 2026-12-16
