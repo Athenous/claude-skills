@@ -209,12 +209,18 @@ if (readme.includes('skills/athenous-spy/SKILL.md') && readme.includes('| `athen
 
 const published = [
   'https://athenous.io/claude-skills/downloads/v1.0.1/athenous-marketing-strategist.zip',
+  'https://athenous.io/claude-skills/downloads/v1.0.2/athenous-marketing-strategist.zip',
   'https://athenous.io/claude-skills/downloads/v1.0.1/athenous-seo-strategist.zip',
   'https://athenous.io/claude-skills/downloads/v1.0.2/athenous-seo-strategist.zip',
+  'https://athenous.io/claude-skills/downloads/v1.0.3/athenous-seo-strategist.zip',
   'https://athenous.io/claude-skills/downloads/v1.0.1/athenous-social-media-manager.zip',
+  'https://athenous.io/claude-skills/downloads/v1.0.2/athenous-social-media-manager.zip',
   'https://athenous.io/claude-skills/downloads/v1.0.1/athenous-ads-strategist.zip',
+  'https://athenous.io/claude-skills/downloads/v1.0.2/athenous-ads-strategist.zip',
   'https://athenous.io/claude-skills/downloads/v1.0.1/athenous-agency-growth.zip',
+  'https://athenous.io/claude-skills/downloads/v1.0.2/athenous-agency-growth.zip',
   'https://athenous.io/claude-skills/downloads/v1.0.3/athenous-spy.zip',
+  'https://athenous.io/claude-skills/downloads/v1.0.4/athenous-spy.zip',
 ];
 for (const url of published) {
   if (!readme.includes(url)) fail(`README missing published download ${url}`);
