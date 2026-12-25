@@ -1,6 +1,10 @@
 ---
 name: athenous-agency-intelligence-report
 description: "Drafts a private client report from saved Spy research. Use when the user wants an executive summary, sources, and limitations for a client. Does not publish the report or invent results."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Agency intelligence report

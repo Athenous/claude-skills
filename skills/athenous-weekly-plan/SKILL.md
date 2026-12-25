@@ -1,6 +1,10 @@
 ---
 name: athenous-weekly-plan
 description: "Plans a week of organic social posts around what is already in the Athenous calendar: finds the gaps, drafts posts to fill them, and saves approved ones as drafts. Use when the user asks what to post this week, what is already scheduled, or to fill or plan their content calendar. Does not publish."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Weekly content plan
