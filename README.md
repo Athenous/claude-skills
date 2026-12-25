@@ -22,14 +22,14 @@ These six skills plan, draft, or critique from what you provide. No Athenous acc
 
 | Skill | Directory | What you get | Last published ZIP |
 | --- | --- | --- | --- |
-| Marketing Strategist | `athenous-marketing-strategist/` | Positioning, priorities, budget, and KPIs from a brief | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-marketing-strategist.zip |
-| SEO Strategist | `athenous-seo-strategist/` | Intent, clusters, a brief, and a roadmap from queries you provide | https://athenous.io/claude-skills/downloads/v1.0.2/athenous-seo-strategist.zip |
-| Social Media Manager | `athenous-social-media-manager/` | Social strategy, drafts, and a calendar. Does not publish | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-social-media-manager.zip |
-| Ads Strategist | `athenous-ads-strategist/` | Campaign structure, tests, and budget plans. Does not change live ads | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-ads-strategist.zip |
-| Agency Growth | `athenous-agency-growth/` | Positioning, packages, acquisition, and onboarding | https://athenous.io/claude-skills/downloads/v1.0.1/athenous-agency-growth.zip |
-| Athenous Spy | `athenous-spy/` | A sourced read of a public URL or pasted page | https://athenous.io/claude-skills/downloads/v1.0.3/athenous-spy.zip |
+| Marketing Strategist | `athenous-marketing-strategist/` | Positioning, priorities, budget, and KPIs from a brief | https://athenous.io/claude-skills/downloads/v1.0.2/athenous-marketing-strategist.zip |
+| SEO Strategist | `athenous-seo-strategist/` | Intent, clusters, a brief, and a roadmap from queries you provide | https://athenous.io/claude-skills/downloads/v1.0.3/athenous-seo-strategist.zip |
+| Social Media Manager | `athenous-social-media-manager/` | Social strategy, drafts, and a calendar. Does not publish | https://athenous.io/claude-skills/downloads/v1.0.2/athenous-social-media-manager.zip |
+| Ads Strategist | `athenous-ads-strategist/` | Campaign structure, tests, and budget plans. Does not change live ads | https://athenous.io/claude-skills/downloads/v1.0.2/athenous-ads-strategist.zip |
+| Agency Growth | `athenous-agency-growth/` | Positioning, packages, acquisition, and onboarding | https://athenous.io/claude-skills/downloads/v1.0.2/athenous-agency-growth.zip |
+| Athenous Spy | `athenous-spy/` | A sourced read of a public URL or pasted page | https://athenous.io/claude-skills/downloads/v1.0.4/athenous-spy.zip |
 
-This repository now contains later source versions: four original standalone skills `1.0.2`, SEO Strategist `1.0.3`, and Spy `1.0.4`. The published versioned ZIPs above stay immutable. The earlier SEO Strategist `v1.0.1` ZIP stays at https://athenous.io/claude-skills/downloads/v1.0.1/athenous-seo-strategist.zip. Build matching ZIPs from this repo with `node scripts/package.mjs`. Do not treat a local `dist/` ZIP as published until it is released on athenous.io.
+The published versioned ZIPs above stay immutable. Earlier files remain available, including https://athenous.io/claude-skills/downloads/v1.0.1/athenous-marketing-strategist.zip, https://athenous.io/claude-skills/downloads/v1.0.1/athenous-seo-strategist.zip, https://athenous.io/claude-skills/downloads/v1.0.2/athenous-seo-strategist.zip, https://athenous.io/claude-skills/downloads/v1.0.1/athenous-social-media-manager.zip, https://athenous.io/claude-skills/downloads/v1.0.1/athenous-ads-strategist.zip, https://athenous.io/claude-skills/downloads/v1.0.1/athenous-agency-growth.zip, and https://athenous.io/claude-skills/downloads/v1.0.3/athenous-spy.zip. Build matching ZIPs from this repo with `node scripts/package.mjs`.
 
 Landing pages:
 
