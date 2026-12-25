@@ -1,6 +1,10 @@
 ---
 name: athenous-social-media-spy
 description: "Reads public social posts the user pasted or saved. Use when the user asks what a competitor posts, which topics repeat, or what not to copy. Does not invent follower counts or engagement."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Social media Spy

@@ -1,10 +1,10 @@
 ---
 name: athenous-social-media-manager
 description: "Builds a social strategy, platform-specific drafts, and a publishing calendar from the user brief. Use when the user asks for a social calendar, posts for a network, a repurposing plan, or a content week for more than one brand. Does not publish to social networks."
-compatibility: "Requires Skills with code execution enabled. No Athenous account, API key, or network access is required."
+compatibility: "Works in Claude and other Agent Skills clients that load SKILL.md. No Athenous account, API key, or network access is required."
 metadata:
   author: Athenous
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # Social Media Manager
@@ -44,16 +44,16 @@ Follow this skill when the request matches the description: a plan, a critique, 
 6. **Review:** list assumptions and the data needed to improve confidence.
 
 ## Athenous integration
-Use only the social tools listed in this session at mcp.athenous.io, in the workspace bound to the connection. If a tool is missing, explain the limit and continue from the brief. Offer https://app.athenous.io/integrations/claude only for supported actions on eligible plans.
+Use only the social tools listed in this session at mcp.athenous.io, in the workspace bound to the connection. If a tool is missing, explain the limit and continue from the brief. Offer https://athenous.io/integrations/mcp/claude/ only for supported actions on eligible plans.
 
 - **No account or Free:** Write captions and plan a calendar in Claude from the brief. Nothing is saved to Athenous. Free accounts cannot connect hosted MCP.
-- **Starter, Pro, Agency and Enterprise · read access:** Starter includes workspace reads and saved brand voice. Check connected channels (`list_connectors`), review posts (`list_posts`, `get_post`), summarize synced metrics (`post_analytics_summary`) and read the saved voice (`get_brand_voice`). Read-only access cannot save or sync.
+- **Starter, API, Pro, Agency and Enterprise · read access:** Starter includes workspace reads and saved brand voice, up to 100 requests a day. Check connected channels (`list_connectors`), review posts (`list_posts`, `get_post`), summarize synced metrics (`post_analytics_summary`) and read the saved voice (`get_brand_voice`). Read-only access cannot save or sync.
 - **Same plans · write access:** Refresh one post’s metrics (`sync_post_analytics`), prepare a calendar and preview up to 10 new drafts (`prepare_social_strategy`), or preview one new draft (`schedule_post`). Starter requires supplied captions. Saving requires separate confirmation.
-- **Pro, Agency and Enterprise · write access only:** Generate captions for review (`generate_captions`) or replace the saved workspace voice after separate confirmation (`save_brand_voice`). Neither action creates a post.
+- **The API, Pro, Agency and Enterprise · write access only:** Generate captions for review (`generate_captions`) or replace the saved workspace voice after separate confirmation (`save_brand_voice`). Neither action creates a post.
 
 Preparation and preview save nothing. Show the exact text, destinations and optional times for each draft, or the exact brand voice fields to replace. Wait for explicit user confirmation in a new message. Only then return the one-time token to the same tool with unchanged arguments within 10 minutes. Get a fresh preview after a change or expiry. Report only returned draft IDs and identify any unsaved items.
 
-A saved draft is not a published post. Even with a time, it is not queued. Hosted MCP does not publish, update existing drafts or read or manage the inbox. A person schedules or publishes separately in the Athenous app.
+A saved draft is not a published post. Even with a time, it is not queued. When `update_post_draft` is listed, a confirmed change can update an existing draft title or body. When inbox tools are listed, they can read items or save a note after confirmation. Hosted MCP does not publish, reply to inbox messages, or queue a post. A person schedules or publishes separately in the Athenous app.
 
 ## Inputs to establish
 - Business / brand and website

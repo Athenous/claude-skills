@@ -1,8 +1,8 @@
 {
   "name": "athenous",
   "displayName": "Athenous",
-  "version": "1.1.0",
-  "description": "Plan marketing in Claude, then read your Athenous workspace, save approved post drafts, recap performance, and review Spy analyses. Six published skills work without an account. Spy workflow skills also work from pasted evidence and are not separate downloads.",
+  "version": "1.2.0",
+  "description": "Install free marketing skills, then optionally connect Athenous to read a workspace, save approved post drafts, recap performance, and review Spy analyses. Six standalone skills work without an account. Connected workflows use MCP only when the session lists the needed tools.",
   "author": {
     "name": "Athenous",
     "url": "https://athenous.io"
@@ -18,6 +18,11 @@
     "./athenous-ads-strategist",
     "./athenous-agency-growth",
     "./athenous-spy",
+    "./skills/athenous-weekly-plan",
+    "./skills/athenous-launch-kit",
+    "./skills/athenous-performance-recap",
+    "./skills/athenous-campaign-check",
+    "./skills/athenous-spy-workspace",
     "./skills/athenous-competitor-research",
     "./skills/athenous-ad-intelligence",
     "./skills/athenous-creative-analysis",

@@ -1,6 +1,10 @@
 ---
 name: athenous-market-research
 description: "Organizes a market question from sources the user provides. Use when the user asks who the buyers are, which alternatives exist, or what is still unknown. Does not invent market size, share, or revenue."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Market research

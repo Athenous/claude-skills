@@ -4,13 +4,13 @@
     "name": "Athenous"
   },
   "metadata": {
-    "description": "Marketing skills for Claude from Athenous."
+    "description": "Free Athenous marketing skills for Claude. Standalone skills work without an account. Connecting Athenous MCP is optional."
   },
   "plugins": [
     {
       "name": "athenous",
       "source": "./",
-      "description": "Plan marketing in Claude, then read your Athenous workspace, save approved post drafts, and recap performance.",
+      "description": "Six standalone marketing skills, connected workspace workflows, Spy research skills, and optional Athenous MCP. Skills do not publish posts or change ads.",
       "category": "marketing"
     }
   ]

@@ -1,6 +1,10 @@
 ---
 name: athenous-campaign-opportunity
 description: "Finds a next test by keeping Spy observations separate from this workspace's campaign metrics. Use when the user asks where to test an original angle. Does not change a budget or invent competitor performance."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Campaign opportunity
