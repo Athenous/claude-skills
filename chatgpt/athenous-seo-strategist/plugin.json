@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "athenous-seo-strategist",
+  "version": "1.0.3",
+  "description": "Builds an SEO plan from queries, pages, and exports the user provides, including search intent, keyword clusters, a content brief, and a roadmap.",
+  "author": {
+    "name": "Athenous",
+    "url": "https://athenous.io"
+  },
+  "homepage": "https://athenous.io/claude-skills/seo-strategist/",
+  "repository": "https://github.com/Athenous/claude-skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["seo", "search-intent", "keyword-clusters", "content-roadmap"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Athenous SEO Strategist",
+        "shortDescription": "Plan SEO from queries you provide",
+        "longDescription": "Research search intent, build keyword clusters, draft content briefs, and plan a 90-day SEO roadmap from queries, pages, and exports you provide. The plugin does not crawl sites, connect to Search Console, or report live rankings.",
+        "developerName": "Athenous",
+        "category": "Productivity",
+        "websiteURL": "https://athenous.io/claude-skills/seo-strategist/",
+        "privacyPolicyURL": "https://athenous.io/privacy-policy/",
+        "defaultPrompt": [
+          "Analyze these Google Search Console queries.",
+          "Create a 90-day content roadmap from this export."
+        ]
+      }
+    }
+  }
+}

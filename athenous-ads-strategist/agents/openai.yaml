@@ -1,0 +1,4 @@
+interface:
+  display_name: "Athenous Ads Strategist"
+  short_description: "Plan paid campaigns from a brief or export"
+  default_prompt: "Use $athenous-ads-strategist to design a campaign structure for lead generation."

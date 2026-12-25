@@ -1,0 +1,71 @@
+{
+  "note": "Available means the SKILL.md exists. Packaged means this repository can build the archive. Documented means README or landing copy describes the install. Tested means a client install was actually run for this change. Published means athenous.io currently serves a versioned ZIP.",
+  "clients": {
+    "claude": { "testedThisChange": false },
+    "cursor": { "testedThisChange": false },
+    "chatgpt": { "testedThisChange": false },
+    "gemini": { "testedThisChange": false }
+  },
+  "skills": {
+    "athenous-marketing-strategist": {
+      "available": true,
+      "platforms": {
+        "claude-plugin": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "claude-cursor-zip": { "packaged": true, "documented": true, "tested": false, "published": true },
+        "chatgpt-plugin": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "chatgpt-skill": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "gemini": { "packaged": true, "documented": true, "tested": false, "published": false }
+      }
+    },
+    "athenous-seo-strategist": {
+      "available": true,
+      "platforms": {
+        "claude-plugin": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "claude-cursor-zip": { "packaged": true, "documented": true, "tested": false, "published": true },
+        "chatgpt-plugin": { "packaged": true, "documented": true, "tested": false, "published": true },
+        "chatgpt-skill": { "packaged": true, "documented": true, "tested": false, "published": true },
+        "gemini": { "packaged": true, "documented": true, "tested": false, "published": false }
+      }
+    },
+    "athenous-social-media-manager": {
+      "available": true,
+      "platforms": {
+        "claude-plugin": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "claude-cursor-zip": { "packaged": true, "documented": true, "tested": false, "published": true },
+        "chatgpt-plugin": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "chatgpt-skill": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "gemini": { "packaged": true, "documented": true, "tested": false, "published": false }
+      }
+    },
+    "athenous-ads-strategist": {
+      "available": true,
+      "platforms": {
+        "claude-plugin": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "claude-cursor-zip": { "packaged": true, "documented": true, "tested": false, "published": true },
+        "chatgpt-plugin": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "chatgpt-skill": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "gemini": { "packaged": true, "documented": true, "tested": false, "published": false }
+      }
+    },
+    "athenous-agency-growth": {
+      "available": true,
+      "platforms": {
+        "claude-plugin": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "claude-cursor-zip": { "packaged": true, "documented": true, "tested": false, "published": true },
+        "chatgpt-plugin": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "chatgpt-skill": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "gemini": { "packaged": true, "documented": true, "tested": false, "published": false }
+      }
+    },
+    "athenous-spy": {
+      "available": true,
+      "platforms": {
+        "claude-plugin": { "packaged": true, "documented": true, "tested": false, "published": false },
+        "claude-cursor-zip": { "packaged": true, "documented": true, "tested": false, "published": true },
+        "chatgpt-plugin": { "packaged": true, "documented": true, "tested": false, "published": true },
+        "chatgpt-skill": { "packaged": true, "documented": true, "tested": false, "published": true },
+        "gemini": { "packaged": true, "documented": true, "tested": false, "published": true }
+      }
+    }
+  }
+}

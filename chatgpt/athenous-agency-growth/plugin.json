@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "athenous-agency-growth",
+  "version": "1.0.2",
+  "description": "Improves agency positioning, service packages, client acquisition, onboarding, and retainer review from numbers and constraints the user provides.",
+  "author": {
+    "name": "Athenous",
+    "url": "https://athenous.io"
+  },
+  "homepage": "https://athenous.io/claude-skills/agency-growth/",
+  "repository": "https://github.com/Athenous/claude-skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["agency", "positioning", "packages", "onboarding"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Athenous Agency Growth",
+        "shortDescription": "Plan agency packaging and delivery",
+        "longDescription": "Improve agency positioning, service packages, client acquisition, onboarding, and retainer review from the numbers and constraints you provide. The plugin does not invent client results or publish client work.",
+        "developerName": "Athenous",
+        "category": "Productivity",
+        "websiteURL": "https://athenous.io/claude-skills/agency-growth/",
+        "privacyPolicyURL": "https://athenous.io/privacy-policy/",
+        "defaultPrompt": [
+          "Help me position my marketing agency.",
+          "Build three monthly service packages."
+        ]
+      }
+    }
+  }
+}
