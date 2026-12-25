@@ -19,3 +19,5 @@ jobs:
         run: node scripts/validate.mjs
       - name: Run tests
         run: node --test scripts/*.test.mjs
+      - name: Build packages and release manifest
+        run: node scripts/package.mjs

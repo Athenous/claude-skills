@@ -1,5 +1,13 @@
 # Changelog
 
+## Repository packaging — 2026-12-25
+
+- Added ChatGPT plugin and skill packaging for every standalone skill, using the same supported manifest fields as Spy.
+- Added separate Gemini ZIPs for every standalone skill. Gemini archives keep `SKILL.md` at the root.
+- Documented Cursor install layout for the existing Claude/Cursor ZIPs.
+- Validation now discovers skills from the filesystem, checks hosted MCP tools against `docs/hosted-mcp-tools.json`, and writes `dist/release-manifest.json`.
+- Did not change skill instructions, published ZIP URLs, or client-test claims.
+
 ## Plugin 1.2.0 — 2026-12-25
 
 - Added the missing connected workflows to the plugin manifest: weekly plan, launch kit, performance recap, campaign check, and Spy workspace.

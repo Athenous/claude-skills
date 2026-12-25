@@ -1,0 +1,4 @@
+interface:
+  display_name: "Athenous Marketing Strategist"
+  short_description: "Plan marketing from a business brief"
+  default_prompt: "Use $athenous-marketing-strategist to build a 30-day marketing strategy."

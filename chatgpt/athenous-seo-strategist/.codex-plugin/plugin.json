@@ -1,0 +1,18 @@
+{
+  "name": "athenous-seo-strategist",
+  "version": "1.0.3",
+  "description": "Builds an SEO plan from queries, pages, and exports the user provides, including search intent, keyword clusters, a content brief, and a roadmap.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Athenous SEO Strategist",
+    "shortDescription": "Plan SEO from queries you provide",
+    "longDescription": "Research search intent, build keyword clusters, draft content briefs, and plan a 90-day SEO roadmap from supplied queries and exports.",
+    "developerName": "Athenous",
+    "category": "Productivity",
+    "websiteURL": "https://athenous.io/claude-skills/seo-strategist/",
+    "privacyPolicyURL": "https://athenous.io/privacy-policy/",
+    "defaultPrompt": [
+      "Analyze these Google Search Console queries."
+    ]
+  }
+}

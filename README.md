@@ -41,7 +41,19 @@ Landing pages:
 - https://athenous.io/claude-skills/agency-growth/
 - https://athenous.io/claude-skills/spy/
 
-The five original skills are written for Claude. The same `SKILL.md` can be loaded by other Agent Skills clients. Spy 1.0.4 is the portable package documented for Claude, Cursor, ChatGPT, and Gemini. This repository does not claim those other clients were re-tested for this change.
+The same `SKILL.md` can be loaded by other Agent Skills clients. File layout is documented below. This repository does not claim those other clients were re-tested for this change.
+
+## Distribution status
+
+| Word | Meaning |
+| --- | --- |
+| Available | The `SKILL.md` is in this repository |
+| Packaged | `node scripts/package.mjs` can build the archive |
+| Documented | Install steps are written here or on athenous.io |
+| Tested | A client install was actually run |
+| Published | athenous.io currently serves a versioned ZIP |
+
+Available, Packaged, and Documented are not Tested. See [docs/distribution.json](docs/distribution.json) and [docs/ownership.md](docs/ownership.md).
 
 ## Connected Athenous skills
 
@@ -114,19 +126,25 @@ The skill `name` must match the folder inside the ZIP. Do not rename the folder.
 
 Until athenous.io republishes downloads, the live ZIPs remain the last published versions listed above. To install the current source, zip the skill directory from this repository so the folder name matches `name`.
 
-## Install Athenous Spy in Cursor, ChatGPT, and Gemini
+## Install in Cursor
 
-The Spy `SKILL.md` is the same file. Only the install location changes. No Athenous account is required.
+The Claude/Cursor ZIP contains a folder whose name matches the skill `name`. Unzip it and copy that folder into `.agents/skills/` or `.cursor/skills/` in the project, or into `~/.agents/skills/` for every local project. Type `/` in Agent chat and select the skill. Cursor also loads `.claude/skills/`. Official reference: [Agent Skills](https://cursor.com/docs/skills). Cursor installation for this repository change has not been re-tested.
 
-**Cursor.** Unzip the Spy ZIP and copy the `athenous-spy` folder into `.agents/skills/` or `.cursor/skills/` in the project, or into `~/.agents/skills/` for every local project. Type `/` in Agent chat and select `athenous-spy`. Cursor also loads `.claude/skills/`. Official reference: [Agent Skills](https://cursor.com/docs/skills).
+## Install in ChatGPT
 
-**ChatGPT.** On ChatGPT web, open Plugins → Add → Upload plugin archive, and select the ChatGPT plugin ZIP from the Spy landing page after it is republished. That archive contains `plugin.json` and `skills/athenous-spy/SKILL.md`. If the Skills tab is available, upload the ChatGPT skill ZIP, which contains `athenous-spy/SKILL.md` and `athenous-spy/agents/openai.yaml`. Codex can also load the unzipped skill folder from `.agents/skills/`. Official references: [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) and [Package your plugin](https://developers.openai.com/plugins/build/plugins). ChatGPT plugin installation for this repository change has not been re-tested.
+ChatGPT packaging is separate from the Claude ZIP.
 
-**Gemini.** In the Gemini app, open Customize → Skills → Create Upload, and upload `SKILL.md` or a ZIP whose main folder contains `SKILL.md`. The Claude ZIP nests `SKILL.md` under `athenous-spy/`, so Gemini Apps should receive the raw `SKILL.md` or the Gemini ZIP. In Gemini CLI, copy the folder to `.gemini/skills/athenous-spy/` or `.agents/skills/athenous-spy/`, or run `gemini skills install https://github.com/Athenous/claude-skills --path athenous-spy`. Official references: [Gemini Apps skills](https://support.google.com/gemini/answer/17094296) and [Gemini CLI skills](https://geminicli.com/docs/cli/skills/). Gemini installation for this repository change has not been re-tested.
+On ChatGPT web, open Plugins → Add → Upload plugin archive, and select `<name>-chatgpt.zip`. That archive contains `plugin.json` and `skills/<name>/SKILL.md`. If the Skills tab is available, upload `<name>-chatgpt-skill.zip`, which contains `<name>/SKILL.md` and `<name>/agents/openai.yaml`. Codex can also load the unzipped skill folder from `.agents/skills/`. Official references: [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) and [Package your plugin](https://developers.openai.com/plugins/build/plugins).
 
-Connecting Athenous is separate. Free accounts cannot connect hosted MCP.
+Published ChatGPT ZIPs currently exist for SEO Strategist 1.0.3 and Athenous Spy 1.0.4. The other standalone ChatGPT archives are Packaged in this repository and are not yet Published. ChatGPT plugin installation for this repository change has not been re-tested.
 
-Other standalone skills can be copied into `.cursor/skills/`, `.agents/skills/`, or `.claude/skills/` as `SKILL.md` folders. That is file layout only. It is not a claim that every client was tested.
+## Install in Gemini
+
+Gemini packaging stays separate because the Claude ZIP nests `SKILL.md` under the skill folder. In the Gemini app, open Customize → Skills → Create Upload, and upload `SKILL.md` or `<name>-gemini.zip`, whose archive root contains `SKILL.md`. In Gemini CLI, copy the folder to `.gemini/skills/<name>/` or `.agents/skills/<name>/`, or run `gemini skills install https://github.com/Athenous/claude-skills --path <name>`. Official references: [Gemini Apps skills](https://support.google.com/gemini/answer/17094296) and [Gemini CLI skills](https://geminicli.com/docs/cli/skills/).
+
+A published Gemini ZIP currently exists for Athenous Spy 1.0.4. Other Gemini archives are Packaged here and are not yet Published. Gemini installation for this repository change has not been re-tested.
+
+Connecting Athenous is separate. Free accounts cannot connect hosted MCP. A read-only connection can read listed workspace data and cannot save or sync.
 
 ## What a skill does not do
 
@@ -139,6 +157,8 @@ node scripts/validate.mjs
 node --test scripts/*.test.mjs
 node scripts/package.mjs
 ```
+
+`node scripts/package.mjs` also writes `dist/release-manifest.json`. That file is generated. It is not a GitHub release.
 
 See [docs/release.md](docs/release.md) for versioning.
 

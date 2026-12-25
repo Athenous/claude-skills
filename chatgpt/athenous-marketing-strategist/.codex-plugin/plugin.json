@@ -1,0 +1,18 @@
+{
+  "name": "athenous-marketing-strategist",
+  "version": "1.0.2",
+  "description": "Builds a full-funnel marketing strategy from a business brief, including positioning, an ideal customer profile, priorities, budget allocation, and KPIs.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Athenous Marketing Strategist",
+    "shortDescription": "Plan marketing from a business brief",
+    "longDescription": "Build positioning, priorities, budget allocation, and KPIs from the brief you provide.",
+    "developerName": "Athenous",
+    "category": "Productivity",
+    "websiteURL": "https://athenous.io/claude-skills/marketing-strategist/",
+    "privacyPolicyURL": "https://athenous.io/privacy-policy/",
+    "defaultPrompt": [
+      "Build a 30-day marketing strategy for my business."
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Athenous Social Media Manager"
+  short_description: "Plan social drafts and a calendar"
+  default_prompt: "Use $athenous-social-media-manager to build my monthly social media calendar."

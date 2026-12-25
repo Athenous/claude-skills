@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "athenous-marketing-strategist",
+  "version": "1.0.2",
+  "description": "Builds a full-funnel marketing strategy from a business brief, including positioning, an ideal customer profile, priorities, budget allocation, and KPIs.",
+  "author": {
+    "name": "Athenous",
+    "url": "https://athenous.io"
+  },
+  "homepage": "https://athenous.io/claude-skills/marketing-strategist/",
+  "repository": "https://github.com/Athenous/claude-skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["marketing", "positioning", "go-to-market", "kpis"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Athenous Marketing Strategist",
+        "shortDescription": "Plan marketing from a business brief",
+        "longDescription": "Build positioning, an ideal customer profile, priorities, budget allocation, and KPIs from the brief you provide. The plugin does not publish, spend, or change an account.",
+        "developerName": "Athenous",
+        "category": "Productivity",
+        "websiteURL": "https://athenous.io/claude-skills/marketing-strategist/",
+        "privacyPolicyURL": "https://athenous.io/privacy-policy/",
+        "defaultPrompt": [
+          "Build a 30-day marketing strategy for my business.",
+          "Help me prioritize my monthly marketing budget."
+        ]
+      }
+    }
+  }
+}
