@@ -1,6 +1,10 @@
 ---
 name: athenous-competitor-research
 description: "Compares competitors from URLs, pasted pages, or saved Spy analyses. Use when the user asks who a competitor is, how offers differ, or which claim to test. Does not invent market share or ad spend."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Competitor research

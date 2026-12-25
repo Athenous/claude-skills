@@ -1,6 +1,10 @@
 ---
 name: athenous-competitor-monitoring
 description: "Reviews changes already recorded on a Spy watchlist. Use when the user asks what changed on a watched page. Does not start a new crawl or invent a change."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Competitor monitoring

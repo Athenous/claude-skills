@@ -1,6 +1,10 @@
 ---
 name: athenous-campaign-strategist
 description: "Turns saved Spy research into an original campaign brief. Use when the user wants angles, an audience hypothesis, or a brief. Does not launch a campaign or copy competitor headlines into live copy."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Campaign strategist

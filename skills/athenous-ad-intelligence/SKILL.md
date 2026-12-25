@@ -1,6 +1,10 @@
 ---
 name: athenous-ad-intelligence
 description: "Reviews ads the user pasted or already saved. Use when the user asks what an ad says, which CTA it uses, or how several saved ads differ. Does not open an ad library or invent reach."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Ad intelligence

@@ -1,6 +1,10 @@
 ---
 name: athenous-creative-analysis
 description: "Finds creative patterns in ads or posts the user provides. Use when the user asks how a creative is structured, which hook repeats, or what to test next. Does not describe an image the user did not provide."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Creative analysis

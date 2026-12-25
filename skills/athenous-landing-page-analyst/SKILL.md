@@ -1,6 +1,10 @@
 ---
 name: athenous-landing-page-analyst
 description: "Reads one public landing page from a URL or pasted copy. Use when the user asks about the offer, proof, CTA, or friction on a page. Does not crawl the rest of the site."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Landing page analyst
