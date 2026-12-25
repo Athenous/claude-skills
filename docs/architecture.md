@@ -1,18 +1,20 @@
 # Skill architecture
 
-This repository ships one Claude plugin and six standalone skill packages.
+This repository ships one Claude plugin and standalone skill packages. Inventory is discovered from the filesystem and compared with `.claude-plugin/plugin.json`.
 
 ## Counts
 
-| Kind | Count | Discoverable in the plugin |
-| --- | --- | --- |
-| Standalone packages | 6 | Yes |
-| Connected workspace workflows | 5 | Yes |
-| Spy research workflows | 10 | Yes |
-| Shared rules | 1 (`athenous-core`) | No |
-| Client discovery copy | 1 (`.agents/skills/athenous-spy`) | Same standalone Spy skill |
+Counts are derived, not hardcoded in validation:
 
-Unique skill names: 22. `SKILL.md` files covered by LICENSE: 22. The `.agents` copy is identical to `athenous-spy/SKILL.md` and is not a separate skill.
+| Kind | Discoverable in the plugin |
+| --- | --- |
+| Standalone packages | Yes |
+| Connected workspace workflows | Yes |
+| Spy research workflows | Yes |
+| Shared rules (`athenous-core`) | No |
+| Client discovery copy (`.agents/skills/athenous-spy`) | Same standalone Spy skill |
+
+The `.agents` copy is identical to `athenous-spy/SKILL.md` and is not a separate skill.
 
 ## Standalone packages
 
@@ -26,6 +28,15 @@ These directories are independently downloadable:
 - `athenous-spy`
 
 They work without an Athenous account. Optional MCP use is described in each file and happens only when the session lists tools.
+
+Each standalone skill can be packaged as:
+
+- Claude/Cursor ZIP: `<name>/SKILL.md`
+- ChatGPT plugin ZIP: `plugin.json`, `.codex-plugin/plugin.json`, `skills/<name>/`
+- ChatGPT skill ZIP: `<name>/SKILL.md` and `<name>/agents/openai.yaml`
+- Gemini ZIP: `SKILL.md` at the archive root
+
+Gemini packaging stays separate because the Claude ZIP nests `SKILL.md` under the skill folder.
 
 ## Connected workflows
 
@@ -41,14 +52,10 @@ They follow `skills/athenous-core/SKILL.md`. Without MCP they continue from past
 
 ## Spy names
 
-Two different jobs used to declare `name: athenous-spy`:
-
-| Path | Role | Name now |
+| Path | Role | Name |
 | --- | --- | --- |
 | `athenous-spy/SKILL.md` | Standalone portable Spy package and ZIP | `athenous-spy` |
 | `skills/athenous-spy-workspace/SKILL.md` | Connected workspace Spy workflow | `athenous-spy-workspace` |
-
-The standalone ZIP, ChatGPT plugin ZIP, Gemini install path, and `.agents/skills/athenous-spy` copy stay on `athenous-spy`. Renaming the connected workflow avoids a plugin name collision and does not change the published standalone install route.
 
 ## Shared instructions
 
@@ -56,4 +63,8 @@ The standalone ZIP, ChatGPT plugin ZIP, Gemini install path, and `.agents/skills
 
 ## Plugin manifest
 
-`.claude-plugin/plugin.json` lists every discoverable skill: 6 standalone + 5 connected + 10 Spy research skills. Every listed path contains `SKILL.md`.
+`.claude-plugin/plugin.json` lists every discoverable skill found on disk, except `athenous-core`. Every listed path contains `SKILL.md`. Validation compares that list with the filesystem instead of a hardcoded skill count.
+
+## Other collections
+
+See [ownership.md](ownership.md). The 50-skill library in `Athenous/athenous-marketing-skills` is a separate catalogue.
