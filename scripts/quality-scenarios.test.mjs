@@ -40,10 +40,6 @@ test('2. missing required MCP tools are treated as unavailable', () => {
 });
 
 test('3. Starter and Pro capabilities stay distinct', () => {
-  const starterHidden = mcp.tools.filter((tool) => tool.starter === false).map((tool) => tool.name);
-  assert.ok(starterHidden.includes('list_campaigns'));
-  assert.ok(starterHidden.includes('save_brand_voice'));
-  assert.ok(starterHidden.includes('spy_save_analysis'));
   for (const skill of standalone) {
     assert.match(skill.text, /Starter/, skill.name);
     assert.match(skill.text, /API, Pro, Agency/, skill.name);

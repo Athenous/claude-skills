@@ -52,9 +52,12 @@ const marketplace = readJson('.claude-plugin/marketplace.json');
 const published = publishedDownloads();
 const distribution = distributionMatrix();
 
-if (mcp.tools.length !== allowedTools.size) fail('docs/hosted-mcp-tools.json has duplicate tool names');
+if (mcp.tools.length !== allowedTools.size) fail('hosted MCP docs have duplicate tool names');
 if (mcp.source !== 'https://developers.athenous.io/mcp') {
   fail('hosted MCP inventory must cite https://developers.athenous.io/mcp');
+}
+if (existsSync(join(root, 'docs/hosted-mcp-tools.json'))) {
+  fail('docs/hosted-mcp-tools.json must not be committed');
 }
 
 for (const skill of licensed) {

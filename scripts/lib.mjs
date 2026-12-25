@@ -88,8 +88,40 @@ export function pluginManifest() {
   return readJson('.claude-plugin/plugin.json');
 }
 
+const MCP_DOCS = 'https://developers.athenous.io/mcp';
+
+function parseToolRows(html) {
+  const rows = [];
+  const pattern = /<tr><td><code>([a-z][a-z0-9_]+)<\/code><\/td><td>[\s\S]*?<\/td><td>([\s\S]*?)<\/td><\/tr>/g;
+  for (const match of html.matchAll(pattern)) {
+    const description = match[2].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    rows.push({
+      name: match[1],
+      description,
+      confirmation: /confirmation/i.test(description) || /confirmationToken/.test(match[0]),
+      access: /preview|save|sync|generate|schedule|prepare|update|analyze|create/i.test(description) ? 'write' : 'read',
+    });
+  }
+  return rows;
+}
+
 export function mcpInventory() {
-  return readJson('docs/hosted-mcp-tools.json');
+  const result = spawnSync('curl', ['-fsSL', MCP_DOCS], { encoding: 'utf8' });
+  if (result.status !== 0) {
+    throw new Error(`could not fetch ${MCP_DOCS}: ${result.stderr || result.stdout || 'curl failed'}`);
+  }
+  const html = result.stdout;
+  const marker = 'Tools with an API key only';
+  const splitAt = html.indexOf(marker);
+  if (splitAt < 0) throw new Error(`${MCP_DOCS} is missing the API-key-only tools section`);
+  const tools = parseToolRows(html.slice(0, splitAt));
+  const forbiddenHosted = parseToolRows(html.slice(splitAt)).map((tool) => tool.name);
+  if (tools.length < 1) throw new Error(`${MCP_DOCS} did not list hosted tools`);
+  return {
+    source: MCP_DOCS,
+    tools,
+    forbiddenHosted,
+  };
 }
 
 export function publishedDownloads() {
