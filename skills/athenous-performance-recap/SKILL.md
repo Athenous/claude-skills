@@ -1,6 +1,10 @@
 ---
 name: athenous-performance-recap
 description: "Turns synced Athenous post and campaign metrics into a short recap: what changed, what worked, what did not, and what to do next. Use when the user asks how their posts or campaigns performed, for a weekly or monthly recap, or for a client update."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Performance recap

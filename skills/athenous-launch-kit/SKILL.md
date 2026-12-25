@@ -1,6 +1,10 @@
 ---
 name: athenous-launch-kit
 description: "Turns one announcement, article or offer into a coordinated sequence of posts adapted to each network, and saves approved ones as Athenous drafts. Use when the user is launching or announcing something, wants to announce it on several networks, or wants one piece of content adapted for LinkedIn, X, Instagram or TikTok. Does not publish."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Launch kit

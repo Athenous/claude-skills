@@ -1,6 +1,10 @@
 ---
 name: athenous-campaign-check
 description: "Reviews paid campaigns in Athenous and flags pacing, performance and setup problems with the evidence for each. Use when the user asks to check, audit or review their ad campaigns, how their ads are doing, or where the budget is going. Recommends changes and does not make them."
+compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Campaign check
@@ -10,7 +14,7 @@ Follow `../athenous-core/SKILL.md` for access and evidence. This skill is read-o
 ## Steps
 
 1. **Set the scope.** Platform, campaigns and period. With many campaigns, start with active ones that have the highest spend.
-2. **Read.** Use `list_campaigns`, then `get_campaign` for the ones in scope. Use `get_campaign_platform_recommendations` for published Meta or Google campaigns, and label those as the platform's advice. If `sync_campaign_analytics` is listed and the numbers look old, offer to refresh them. Without a connection, work from an export.
+2. **Read.** Use `list_campaigns`, then `get_campaign` for the ones in scope. `get_campaign` has status and schedule, not spend or budget. If `get_campaign_publications` is listed, use it for each published campaign's last-synced spend, clicks, conversions and currency, and check `last_synced_at` and any `metrics_error`. Use `get_campaign_platform_recommendations` for published Meta or Google campaigns, and label those as the platform's advice. If `sync_campaign_analytics` is listed and the numbers look old, offer to refresh them. Without spend from a tool, ask for the budget and an export; never estimate spend.
 3. **Check each campaign.**
    - **Pacing:** spend against budget and the days elapsed. Show the calculation.
    - **Performance:** cost per result against this account's other campaigns with the same objective.

@@ -1,5 +1,31 @@
 # Changelog
 
+## Plugin 1.2.0 — 2026-12-25
+
+- Added the missing connected workflows to the plugin manifest: weekly plan, launch kit, performance recap, campaign check, and Spy workspace.
+- Renamed the connected Spy workflow from `athenous-spy` to `athenous-spy-workspace` so it no longer collides with the standalone Spy package.
+- Kept `athenous-core` as shared internal guidance, not a discoverable plugin skill.
+- Corrected hosted MCP capability text: Starter and API can connect; listed tools can update a draft or handle inbox notes after confirmation; publishing, campaign launches, and budget changes stay in the app.
+- Added repository validation, packaging, and a GitHub Actions workflow.
+- Standalone source versions are 1.0.2 for Marketing Strategist, Social Media Manager, Ads Strategist, and Agency Growth. SEO Strategist source is 1.0.3 because 1.0.2 is already published on athenous.io. Spy source is 1.0.4. Previously published versioned ZIP URLs stay unchanged.
+
+## Spy 1.0.4 — 2026-12-25
+
+- Corrected hosted MCP plan and draft/inbox capability text in the standalone Spy skill.
+- Left the published Spy `v1.0.3` ZIP unchanged.
+
+## SEO Strategist 1.0.3 — 2026-12-25
+
+- Pointed optional MCP connection steps at the current Athenous MCP guides.
+- Corrected hosted MCP plan eligibility and draft/inbox capability text.
+- Left the published SEO `v1.0.2` ZIP unchanged.
+
+## Standalone skills 1.0.2 — 2026-12-25
+
+- Pointed optional MCP connection steps at the current Athenous MCP guides.
+- Corrected hosted MCP plan eligibility and draft/inbox capability text.
+- Left the published `v1.0.1` ZIPs unchanged.
+
 ## Spy 1.0.3 — 2026-12-21
 
 - Added a ChatGPT plugin ZIP with `plugin.json`, `.codex-plugin/plugin.json`, and `skills/athenous-spy/`.

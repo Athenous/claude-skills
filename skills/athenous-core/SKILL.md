@@ -1,6 +1,10 @@
 ---
 name: athenous-core
 description: "Ground rules for working in a connected Athenous workspace through MCP: checking access, finding connected accounts, and previewing and saving post drafts safely. Use when the user mentions their Athenous workspace, connected channels, saved drafts, or Athenous analytics, or when another Athenous skill needs these rules."
+compatibility: "Shared rules for connected Athenous skills. Not a standalone user workflow. Athenous MCP is required only for workspace actions."
+metadata:
+  author: Athenous
+  version: "1.2.0"
 ---
 
 # Athenous workspace rules
@@ -9,9 +13,9 @@ description: "Ground rules for working in a connected Athenous workspace through
 
 Use only the Athenous tools listed in this session, with their exact names and fields. The list depends on the plan and the access the user approved.
 
-- **Read:** workspaces, connected accounts, posts, campaigns, synced analytics, saved brand voice, saved Spy analyses, Spy watchlists.
-- **Save:** new post drafts, after a preview and a separate confirmation. Spy analysis saves and watchlist creates also need a preview and a separate confirmation.
-- **Not available here:** publishing or queueing a post, launching or editing a campaign, changing a budget. A person does these in the Athenous app. Never say one of them happened.
+- **Read:** workspaces, connected accounts, posts, campaigns, synced analytics, saved brand voice, saved Spy analyses, Spy watchlists. Inbox reads only when inbox tools are listed.
+- **Save:** new post drafts, after a preview and a separate confirmation. A listed `update_post_draft` can change an existing draft title or body after the same confirmation. Spy analysis saves, watchlist creates, reports, and campaign briefs also need a preview and a separate confirmation. Inbox notes and inbox item updates need confirmation when those tools are listed.
+- **Not available here:** publishing or queueing a post, launching or editing a campaign, changing a budget, or replying to an inbox message. A person does these in the Athenous app. Never say one of them happened.
 
 ## Before acting
 
@@ -21,7 +25,7 @@ Use only the Athenous tools listed in this session, with their exact names and f
 
 ## If Athenous is not connected
 
-Say so in one sentence, then do the work from what the user provides: pasted posts, an export, or a brief. The user can sign in from the plugin's Athenous connector (`/mcp` in Claude Code). Connecting needs a Starter, Pro, Agency or Enterprise plan. Free accounts cannot connect, so do not send a Free user to sign in. Do not retry a failed sign-in or plan error in a loop.
+Say so in one sentence, then do the work from what the user provides: pasted posts, an export, or a brief. The user can sign in from the plugin's Athenous connector (`/mcp` in Claude Code). Connecting needs a Starter, API, Pro, Agency or Enterprise plan. Free accounts cannot connect, so do not send a Free user to sign in. If sign-in expired or failed, ask the user to reconnect. Do not retry a failed sign-in or plan error in a loop.
 
 ## Saving drafts
 
@@ -31,13 +35,13 @@ Say so in one sentence, then do the work from what the user provides: pasted pos
 4. Call the same tool with unchanged arguments and the returned token, within 10 minutes. If anything changed or the token expired, start again with a new preview.
 5. Report only the draft IDs returned, and list anything that was not saved.
 
-Use `schedule_post` for one draft and `prepare_social_strategy` for a batch of up to 10. Despite the name, `schedule_post` saves a draft. A time on a draft is a suggestion until a person schedules it in the app.
+Use `schedule_post` for one draft and `prepare_social_strategy` for a batch of up to 10. Despite the name, `schedule_post` saves a draft. A time on a draft is a suggestion until a person schedules it in the app. Use `update_post_draft` only when it is listed and the user asked to change an existing draft.
 
-If a save fails or the result is unclear, check `list_posts` before trying again, so the user does not get duplicates.
+If a save fails or the result is unclear, check `list_posts` before trying again, so the user does not get duplicates. If `schedule_post` returned an idempotency key after a failed confirmed call, reuse that key for the same draft. Pass a new key only when the user wants a second identical draft.
 
 ## Voice
 
-Read the saved voice with `get_brand_voice` before drafting. If it is empty, ask one question about audience and tone, or write in a neutral professional voice and say so.
+Read the voice strategy will use with `get_brand_voice` and `profile: "effective"` when that selector is listed. `profile: "workspace"` is the shared profile only. If the source is `default` or `request`, say it is not a saved workspace voice. Do not treat `savedBrandVoice` or `brand_voice_applied` as proof that a generated voice was stored. If the voice is empty, ask one question about audience and tone, or write in a neutral professional voice and say so.
 
 ## Evidence
 
