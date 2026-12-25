@@ -17,11 +17,14 @@ Standalone package versions move independently. A published versioned ZIP URL ne
 
 ## What stays immutable
 
-These published URLs remain the last released bytes until a landing release replaces only the unversioned current URLs:
+These published URLs remain immutable:
 
 - `https://athenous.io/claude-skills/downloads/v1.0.1/` for the five original skills
+- `https://athenous.io/claude-skills/downloads/v1.0.2/` for Marketing Strategist, Social Media Manager, Ads Strategist, and Agency Growth
 - `https://athenous.io/claude-skills/downloads/v1.0.2/athenous-seo-strategist.zip`
+- `https://athenous.io/claude-skills/downloads/v1.0.3/athenous-seo-strategist.zip`
 - `https://athenous.io/claude-skills/downloads/v1.0.3/athenous-spy.zip`
+- `https://athenous.io/claude-skills/downloads/v1.0.4/athenous-spy.zip`
 
 Do not rewrite those files in this repository. This repo does not store the published ZIP binaries.
 

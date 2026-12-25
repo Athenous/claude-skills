@@ -8,6 +8,7 @@
 - Corrected hosted MCP capability text: Starter and API can connect; listed tools can update a draft or handle inbox notes after confirmation; publishing, campaign launches, and budget changes stay in the app.
 - Added repository validation, packaging, and a GitHub Actions workflow.
 - Standalone source versions are 1.0.2 for Marketing Strategist, Social Media Manager, Ads Strategist, and Agency Growth. SEO Strategist source is 1.0.3 because 1.0.2 is already published on athenous.io. Spy source is 1.0.4. Previously published versioned ZIP URLs stay unchanged.
+- athenous.io now publishes those source versions as the current downloads.
 
 ## Spy 1.0.4 — 2026-12-25
 
