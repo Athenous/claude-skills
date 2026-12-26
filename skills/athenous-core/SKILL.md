@@ -4,7 +4,7 @@ description: "Ground rules for working in a connected Athenous workspace through
 compatibility: "Shared rules for connected Athenous skills. Not a standalone user workflow. Athenous MCP is required only for workspace actions."
 metadata:
   author: Athenous
-  version: "1.2.1"
+  version: "1.2.2"
 ---
 
 # Athenous workspace rules

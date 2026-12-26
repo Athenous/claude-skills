@@ -1,5 +1,9 @@
 # Changelog
 
+## Plugin 1.2.2 — 2026-12-26
+
+- Matched the Spy skills to version 1.3.0 of the Athenous server, which has one tool for saved captures and saves an analysis with the analyze tools. They also work with the previous version.
+
 ## Plugin 1.2.1 — 2026-12-26
 
 - Rewrote the README for people who find the plugin in Claude's directory. Other apps, downloads and test status moved to `docs/install.md`.
