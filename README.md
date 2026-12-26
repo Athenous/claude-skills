@@ -73,7 +73,7 @@ The plugin contains only text instructions. It runs no scripts and has no hooks.
 /plugin install athenous@athenous
 ```
 
-For ChatGPT, Cursor, Gemini or a single skill, see the [install guide](https://github.com/Athenous/claude-skills/blob/main/docs/install.md). For help, write to us at [athenous.io/contact](https://athenous.io/contact/).
+For ChatGPT, Cursor, Gemini or a single skill, see the [install guide](https://github.com/Athenous/claude-skills/blob/development/docs/install.md). For help, write to us at [athenous.io/contact](https://athenous.io/contact/).
 
 ## License
 
