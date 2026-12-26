@@ -4,7 +4,7 @@ description: "Finds a next test by keeping Spy observations separate from this w
 compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
 metadata:
   author: Athenous
-  version: "1.2.1"
+  version: "1.2.2"
 ---
 
 # Campaign opportunity
