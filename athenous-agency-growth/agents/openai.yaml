@@ -1,4 +1,0 @@
-interface:
-  display_name: "Athenous Agency Growth"
-  short_description: "Plan agency packaging and delivery"
-  default_prompt: "Use $athenous-agency-growth to build three monthly service packages."
