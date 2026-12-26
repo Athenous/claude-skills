@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "athenous-social-media-manager",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Builds a social strategy, platform-specific drafts, and a publishing calendar from the user brief.",
   "author": {
     "name": "Athenous",

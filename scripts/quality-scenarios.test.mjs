@@ -52,7 +52,7 @@ test('3. Starter and Pro capabilities stay distinct', () => {
 test('4. read-only permissions cannot save or sync', () => {
   assert.match(skillText('athenous-social-media-manager'), /Read-only access cannot save or sync/);
   assert.match(skillText('athenous-campaign-check'), /This skill is read-only/);
-  assert.match(read('README.md'), /read-only|write access/i);
+  assert.match(read("README.md"), /after you approve/i);
 });
 
 test('5. draft preview does not save', () => {

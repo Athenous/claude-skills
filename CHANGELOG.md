@@ -1,5 +1,12 @@
 # Changelog
 
+## Plugin 1.2.1 — 2026-12-26
+
+- Rewrote the README for people who find the plugin in Claude's directory. Other apps, downloads and test status moved to `docs/install.md`.
+- Said plainly that, on the API, Agency and Enterprise plans, the connector can publish a Meta campaign after a person approves it in Athenous, and that no skill here uses that tool.
+- Added the support, documentation, terms, license, icon and network fields to `plugin.json`.
+- Standalone source versions are now 1.0.3 for Marketing Strategist, Social Media Manager, Ads Strategist and Agency Growth, 1.0.4 for SEO Strategist, and 1.0.5 for Spy. athenous.io still serves the previous downloads, which do not change.
+
 ## Repository packaging — 2026-12-25
 
 - Added ChatGPT plugin and skill packaging for every standalone skill, using the same supported manifest fields as Spy.

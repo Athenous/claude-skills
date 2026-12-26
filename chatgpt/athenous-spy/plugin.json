@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "athenous-spy",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Analyze a public URL or pasted page text as competitive intelligence. Facts, interpretations, and limitations stay separate.",
   "author": {
     "name": "Athenous",

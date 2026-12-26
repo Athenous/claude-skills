@@ -1,6 +1,6 @@
 {
   "name": "athenous-marketing-strategist",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Builds a full-funnel marketing strategy from a business brief, including positioning, an ideal customer profile, priorities, budget allocation, and KPIs.",
   "skills": "./skills/",
   "interface": {
