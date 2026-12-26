@@ -1,4 +1,0 @@
-interface:
-  display_name: "Athenous SEO Strategist"
-  short_description: "Plan SEO from queries you provide"
-  default_prompt: "Use $athenous-seo-strategist to cluster these Search Console queries."
