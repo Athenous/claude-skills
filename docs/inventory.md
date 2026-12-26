@@ -22,12 +22,12 @@ LICENSE covers the licensed instruction files discovered in this repository. One
 
 | Name | Path | Version | Claude/Cursor ZIP | ChatGPT | Gemini |
 | --- | --- | --- | --- | --- | --- |
-| athenous-marketing-strategist | `athenous-marketing-strategist/SKILL.md` | 1.0.2 | Published 1.0.2 | Packaged, not published | Packaged, not published |
-| athenous-seo-strategist | `athenous-seo-strategist/SKILL.md` | 1.0.3 | Published 1.0.3 | Published 1.0.3 | Packaged, not published |
-| athenous-social-media-manager | `athenous-social-media-manager/SKILL.md` | 1.0.2 | Published 1.0.2 | Packaged, not published | Packaged, not published |
-| athenous-ads-strategist | `athenous-ads-strategist/SKILL.md` | 1.0.2 | Published 1.0.2 | Packaged, not published | Packaged, not published |
-| athenous-agency-growth | `athenous-agency-growth/SKILL.md` | 1.0.2 | Published 1.0.2 | Packaged, not published | Packaged, not published |
-| athenous-spy | `athenous-spy/SKILL.md` | 1.0.4 | Published 1.0.4 | Published 1.0.4 | Published 1.0.4 |
+| athenous-marketing-strategist | `athenous-marketing-strategist/SKILL.md` | 1.0.3 | Published 1.0.2 | Packaged, not published | Packaged, not published |
+| athenous-seo-strategist | `athenous-seo-strategist/SKILL.md` | 1.0.4 | Published 1.0.3 | Published 1.0.3 | Packaged, not published |
+| athenous-social-media-manager | `athenous-social-media-manager/SKILL.md` | 1.0.3 | Published 1.0.2 | Packaged, not published | Packaged, not published |
+| athenous-ads-strategist | `athenous-ads-strategist/SKILL.md` | 1.0.3 | Published 1.0.2 | Packaged, not published | Packaged, not published |
+| athenous-agency-growth | `athenous-agency-growth/SKILL.md` | 1.0.3 | Published 1.0.2 | Packaged, not published | Packaged, not published |
+| athenous-spy | `athenous-spy/SKILL.md` | 1.0.5 | Published 1.0.4 | Published 1.0.4 | Published 1.0.4 |
 
 ### Connected workflows
 

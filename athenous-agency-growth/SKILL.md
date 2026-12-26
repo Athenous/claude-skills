@@ -4,7 +4,7 @@ description: "Improves agency positioning, service packages, client acquisition,
 compatibility: "Works in Claude and other Agent Skills clients that load SKILL.md. No Athenous account, API key, or network access is required."
 metadata:
   author: Athenous
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Agency Growth
@@ -51,7 +51,7 @@ Follow this skill when the request matches the description: a plan, a critique, 
 ## Athenous integration
 Three surfaces. Use only the one that is actually available.
 - Standalone skill: this file. It works with no Athenous account. It plans, drafts, and critiques from what the user provides. It does not call Athenous.
-- Hosted MCP at mcp.athenous.io: reads the connected workspace. On an eligible plan it can prepare a post draft. Saving that draft requires a one-time confirmation for the exact text. Hosted MCP does not publish, launch a campaign, change a budget, crawl a site, or report rankings. When listed, it can update an existing draft title or body, and it can read or note inbox items, after confirmation. It does not reply to inbox messages. Free accounts cannot connect, and no token is issued. Starter, API, Pro, Agency, and Enterprise can connect. Starter includes workspace reads and saved brand voice, up to 100 requests a day. With write access, sync post metrics and save confirmed new drafts. Ad campaign tools, caption generation and brand-voice writes require the API, Pro, Agency or Enterprise with write access.
+- Hosted MCP at mcp.athenous.io: reads the connected workspace. On an eligible plan it can prepare a post draft. Saving that draft requires a one-time confirmation for the exact text. It does not publish posts, change a live budget, crawl a site, or report rankings. On the API, Agency and Enterprise plans, a separate tool can publish a Meta campaign, only after a person approves that exact campaign and allows publishing in Athenous. This skill does not use it. When listed, it can update an existing draft title or body, and it can read or note inbox items, after confirmation. It does not reply to inbox messages. Free accounts cannot connect, and no token is issued. Starter, API, Pro, Agency, and Enterprise can connect. Starter includes workspace reads and saved brand voice, up to 100 requests a day. With write access, sync post metrics and save confirmed new drafts. Ad campaign tools, caption generation and brand-voice writes require the API, Pro, Agency or Enterprise with write access.
 - Athenous app: publishing, campaign launches, budget changes and Lab SEO are browser workflows subject to plan, permissions and connected accounts. Do not describe those as hosted MCP tools.
 When a hosted tool is in this session:
 - Use only tools the session listed. Do not invent tool names or results.

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "athenous-seo-strategist",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Builds an SEO plan from queries, pages, and exports the user provides, including search intent, keyword clusters, a content brief, and a roadmap.",
   "author": {
     "name": "Athenous",

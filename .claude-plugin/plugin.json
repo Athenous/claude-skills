@@ -1,16 +1,29 @@
 {
   "name": "athenous",
   "displayName": "Athenous",
-  "version": "1.2.0",
-  "description": "Install free marketing skills, then optionally connect Athenous to read a workspace, save approved post drafts, recap performance, and review Spy analyses. Six standalone skills work without an account. Connected workflows use MCP only when the session lists the needed tools.",
+  "version": "1.2.1",
+  "description": "Marketing skills for agencies and small teams: strategy, SEO, social posts, ads and competitor research. They work from what you paste. Connect Athenous to also read your workspace and save drafts you approve.",
   "author": {
     "name": "Athenous",
     "url": "https://athenous.io"
   },
   "homepage": "https://athenous.io/claude-skills/",
+  "documentationUrl": "https://athenous.io/integrations/mcp/claude/",
+  "supportUrl": "https://athenous.io/contact/",
   "privacyPolicyUrl": "https://athenous.io/privacy-policy/",
+  "termsOfServiceUrl": "https://athenous.io/terms-of-service/",
   "repository": "https://github.com/Athenous/claude-skills",
-  "keywords": ["marketing", "social-media", "content-calendar", "seo", "paid-ads", "agency", "analytics"],
+  "license": "CC-BY-4.0",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "marketing",
+    "social-media",
+    "content-calendar",
+    "seo",
+    "paid-ads",
+    "agency",
+    "analytics"
+  ],
   "skills": [
     "./athenous-marketing-strategist",
     "./athenous-seo-strategist",
@@ -33,5 +46,10 @@
     "./skills/athenous-agency-intelligence-report",
     "./skills/athenous-market-research",
     "./skills/athenous-campaign-opportunity"
-  ]
+  ],
+  "network": {
+    "hosts": [
+      "mcp.athenous.io"
+    ]
+  }
 }

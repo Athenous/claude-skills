@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "athenous-agency-growth",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Improves agency positioning, service packages, client acquisition, onboarding, and retainer review from numbers and constraints the user provides.",
   "author": {
     "name": "Athenous",

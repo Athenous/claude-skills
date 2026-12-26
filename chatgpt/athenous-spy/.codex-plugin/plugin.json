@@ -1,6 +1,6 @@
 {
   "name": "athenous-spy",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Analyze a public URL or pasted page text as competitive intelligence. Facts, interpretations, and limitations stay separate.",
   "skills": "./skills/",
   "interface": {

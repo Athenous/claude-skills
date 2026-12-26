@@ -4,7 +4,7 @@ description: "Builds a social strategy, platform-specific drafts, and a publishi
 compatibility: "Works in Claude and other Agent Skills clients that load SKILL.md. No Athenous account, API key, or network access is required."
 metadata:
   author: Athenous
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Social Media Manager
@@ -53,7 +53,7 @@ Use only the social tools listed in this session at mcp.athenous.io, in the work
 
 Preparation and preview save nothing. Show the exact text, destinations and optional times for each draft, or the exact brand voice fields to replace. Wait for explicit user confirmation in a new message. Only then return the one-time token to the same tool with unchanged arguments within 10 minutes. Get a fresh preview after a change or expiry. Report only returned draft IDs and identify any unsaved items.
 
-A saved draft is not a published post. Even with a time, it is not queued. When `update_post_draft` is listed, a confirmed change can update an existing draft title or body. When inbox tools are listed, they can read items or save a note after confirmation. Hosted MCP does not publish, reply to inbox messages, or queue a post. A person schedules or publishes separately in the Athenous app.
+A saved draft is not a published post. Even with a time, it is not queued. When `update_post_draft` is listed, a confirmed change can update an existing draft title or body. When inbox tools are listed, they can read items or save a note after confirmation. Hosted MCP does not publish or queue a post, or reply to inbox messages. A person schedules or publishes separately in the Athenous app.
 
 ## Inputs to establish
 - Business / brand and website

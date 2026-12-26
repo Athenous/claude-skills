@@ -25,7 +25,8 @@ const fail = (message) => errors.push(message);
 
 const ALLOWED_PLUGIN_FIELDS = new Set([
   'name', 'displayName', 'version', 'description', 'author', 'homepage',
-  'privacyPolicyUrl', 'repository', 'keywords', 'skills',
+  'documentationUrl', 'supportUrl', 'privacyPolicyUrl', 'termsOfServiceUrl', 'repository', 'license', 'icon', 'network',
+  'keywords', 'skills',
 ]);
 const ALLOWED_CHATGPT_PLUGIN_FIELDS = new Set([
   '$schema', 'name', 'version', 'description', 'author', 'homepage',
@@ -188,18 +189,24 @@ for (const skill of licensed) {
 if (license.includes('skills/athenous-spy/SKILL.md')) fail('LICENSE still lists skills/athenous-spy/SKILL.md');
 
 const readme = read('README.md');
+const install = read('docs/install.md');
 if (!readme.includes('athenous-spy-workspace')) fail('README must document athenous-spy-workspace');
+// The directory shows the README as the listing, and its security scan rejects behaviour that is not disclosed there.
+if (!/Meta campaign[^.]*ad spend/.test(readme)) fail('README must say that a connector tool can publish a Meta campaign and start ad spend');
+for (const skill of plugin.skills) {
+  if (!readme.includes(`\`${skill.split('/').pop()}\``)) fail(`README must list ${skill}`);
+}
 if (!readme.includes('https://mcp.athenous.io/mcp')) fail('README must link the hosted MCP URL');
 if (!readme.includes('https://athenous.io')) fail('README must link athenous.io');
 if (!readme.includes('https://app.athenous.io')) fail('README must link app.athenous.io');
-if (!readme.includes('Available')) fail('README must distinguish Available packaging states');
-if (!readme.includes('Packaged')) fail('README must distinguish Packaged state');
-if (!readme.includes('Documented')) fail('README must distinguish Documented state');
-if (!readme.includes('Tested')) fail('README must distinguish Tested state');
-if (!readme.includes('Published')) fail('README must distinguish Published state');
+if (!install.includes('Available')) fail('docs/install.md must distinguish Available packaging states');
+if (!install.includes('Packaged')) fail('docs/install.md must distinguish Packaged state');
+if (!install.includes('Documented')) fail('docs/install.md must distinguish Documented state');
+if (!install.includes('Tested')) fail('docs/install.md must distinguish Tested state');
+if (!install.includes('Published')) fail('docs/install.md must distinguish Published state');
 for (const url of published.immutable) {
-  if (!readme.includes(url) && !read('docs/release.md').includes(url)) {
-    fail(`published download ${url} is missing from README.md and docs/release.md`);
+  if (!install.includes(url) && !read('docs/release.md').includes(url)) {
+    fail(`published download ${url} is missing from docs/install.md and docs/release.md`);
   }
 }
 

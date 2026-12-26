@@ -1,6 +1,6 @@
 {
   "name": "athenous-ads-strategist",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Plans paid campaign structure, creative tests, and budget allocation from a brief or a campaign export.",
   "skills": "./skills/",
   "interface": {

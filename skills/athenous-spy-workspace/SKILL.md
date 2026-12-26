@@ -4,7 +4,7 @@ description: "Reads saved Spy analyses and, when listed, analyzes a public URL i
 compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
 metadata:
   author: Athenous
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Spy workspace analysis
