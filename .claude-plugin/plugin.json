@@ -46,10 +46,5 @@
     "./skills/athenous-agency-intelligence-report",
     "./skills/athenous-market-research",
     "./skills/athenous-campaign-opportunity"
-  ],
-  "network": {
-    "hosts": [
-      "mcp.athenous.io"
-    ]
-  }
+  ]
 }
