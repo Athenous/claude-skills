@@ -4,7 +4,7 @@ description: "Plans a week of organic social posts around what is already in the
 compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
 metadata:
   author: Athenous
-  version: "1.2.3"
+  version: "1.2.4"
 ---
 
 # Weekly content plan
@@ -14,11 +14,11 @@ Follow `../athenous-core/SKILL.md` for accounts, previews and saving.
 ## Steps
 
 1. **Set the week.** Dates, timezone, networks, and any launch, theme or link to include. Ask at most two questions.
-2. **Read the calendar.** Use `list_connectors`, then `list_posts` for draft, scheduled and published posts. Follow the cursor until the week is covered. Without a connection, ask the user to paste what is planned.
+2. **Read the calendar.** Use `list_connectors`, then `list_posts` for draft, scheduled and published posts. Follow the cursor until the week is covered. Without a connection, ask the user to paste what is planned. If the workspace is connected but empty, do not stop there: plan the week from the user's brief.
 3. **Show the gaps.** One table: day, network, existing post or "gap". Use the cadence the user states. If there is none, infer it from recent posts and label it as an assumption.
 4. **Draft for the gaps.** Read `get_brand_voice` first. Vary the angle across the week: an insight, proof, behind the scenes, a product tip, a question. Write each network its own version. Do not repeat a topic already in the calendar.
 5. **Present the plan.** Date, time with timezone, network and account, full text, asset needed, angle.
-6. **Save what the user approves**, in batches of up to 10. Flag rows that still need an image or video.
+6. **Save what the user approves**, in batches of up to 10 for connected accounts, or one by one without an account. Flag rows that still need an image or video.
 7. **Close** with the draft IDs, what was not saved, and one line: review and schedule them at https://app.athenous.io/post.
 
 ## Quality bar

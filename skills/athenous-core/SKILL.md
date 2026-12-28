@@ -4,7 +4,7 @@ description: "Ground rules for working in a connected Athenous workspace through
 compatibility: "Shared rules for connected Athenous skills. Not a standalone user workflow. Athenous MCP is required only for workspace actions."
 metadata:
   author: Athenous
-  version: "1.2.3"
+  version: "1.2.4"
 ---
 
 # Athenous workspace rules
@@ -20,8 +20,8 @@ Use only the Athenous tools listed in this session, with their exact names and f
 ## Before acting
 
 1. **Confirm the workspace.** The connection is bound to one workspace, chosen at sign-in. Name it. To use another one, the user reconnects.
-2. **Resolve accounts with `list_connectors`.** Match the network and account the user named. If two match, ask which. Never invent a `connectorId`, and do not save a draft without one.
-3. **If a network is not connected**, say so and point to https://app.athenous.io/connections. Continue with text the user can copy.
+2. **Resolve accounts with `list_connectors`.** Match the network and account the user named. If two match, ask which. Never invent a `connectorId`.
+3. **If a network is not connected**, continue: a draft does not need an account. Write the post, then offer to save it with `schedule_post`: name the network in `channels` and leave it out of `channelSettings`. Say that the account is needed only to schedule or publish, and that a person connects it at https://app.athenous.io/connections. If the tool does not accept that network, give text the user can copy.
 
 ## If Athenous is not connected
 
@@ -30,12 +30,12 @@ Say so in one sentence, then do the work from what the user provides: pasted pos
 ## Saving drafts
 
 1. Call the tool without a confirmation token. This returns a preview and saves nothing.
-2. Show the exact text, account, and optional time with its timezone.
+2. Show the exact text, the account or "no account connected", and the optional time with its timezone.
 3. Wait for the user to approve that preview in a new message. An earlier general "go ahead" is not approval.
 4. Call the same tool with unchanged arguments and the returned token, within 10 minutes. If anything changed or the token expired, start again with a new preview.
-5. Report only the draft IDs returned, and list anything that was not saved.
+5. Report only the draft IDs returned, with the link that opens each draft when the tool returns one, and list anything that was not saved.
 
-Use `schedule_post` for one draft and `prepare_social_strategy` for a batch of up to 10. Despite the name, `schedule_post` saves a draft. A time on a draft is a suggestion until a person schedules it in the app. Use `update_post_draft` only when it is listed and the user asked to change an existing draft.
+Use `schedule_post` for one draft and `prepare_social_strategy` for a batch of up to 10. The batch needs a connected account for every post. Without one, save each post with `schedule_post`, up to three at first, and ask whether to save more. Despite the name, `schedule_post` saves a draft. A time on a draft is a suggestion until a person schedules it in the app. Use `update_post_draft` only when it is listed and the user asked to change an existing draft.
 
 If a save fails or the result is unclear, check `list_posts` before trying again, so the user does not get duplicates. If `schedule_post` returned an idempotency key after a failed confirmed call, reuse that key for the same draft. Pass a new key only when the user wants a second identical draft.
 

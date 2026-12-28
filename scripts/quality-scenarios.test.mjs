@@ -105,6 +105,8 @@ test('10. workspace and connector selection stay on the bound connection', () =>
   assert.match(core, /The connection is bound to one workspace/);
   assert.match(core, /To use another one, the user reconnects/);
   assert.match(core, /Never invent a `connectorId`/);
+  assert.match(core, /a draft does not need an account/);
+  assert.doesNotMatch(core, /do not save a draft without/);
   for (const skill of standalone) {
     assert.match(skill.text, /The workspace is the one on the connection|workspace bound to the connection/, skill.name);
   }
