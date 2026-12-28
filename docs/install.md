@@ -72,7 +72,7 @@ Gemini packaging stays separate because the Claude ZIP nests `SKILL.md` under th
 
 A published Gemini ZIP currently exists for Athenous Spy 1.0.4. Other Gemini archives are Packaged here and are not yet Published. Gemini installation for this repository change has not been re-tested.
 
-Connecting Athenous is separate. Free accounts cannot connect hosted MCP. A read-only connection can read listed workspace data and cannot save or sync.
+Connecting Athenous is separate. Every plan can connect hosted MCP. On Free, each request uses 2 of the 200 monthly AI credits. A read-only connection can read listed workspace data and cannot save or sync.
 
 ## Validate and package
 

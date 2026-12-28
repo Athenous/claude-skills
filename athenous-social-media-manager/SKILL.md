@@ -4,7 +4,7 @@ description: "Builds a social strategy, platform-specific drafts, and a publishi
 compatibility: "Works in Claude and other Agent Skills clients that load SKILL.md. No Athenous account, API key, or network access is required."
 metadata:
   author: Athenous
-  version: "1.0.3"
+  version: "1.0.4"
 ---
 
 # Social Media Manager
@@ -46,9 +46,9 @@ Follow this skill when the request matches the description: a plan, a critique, 
 ## Athenous integration
 Use only the social tools listed in this session at mcp.athenous.io, in the workspace bound to the connection. If a tool is missing, explain the limit and continue from the brief. Offer https://athenous.io/integrations/mcp/claude/ only for supported actions on eligible plans.
 
-- **No account or Free:** Write captions and plan a calendar in Claude from the brief. Nothing is saved to Athenous. Free accounts cannot connect hosted MCP.
-- **Starter, API, Pro, Agency and Enterprise · read access:** Starter includes workspace reads and saved brand voice, up to 100 requests a day. Check connected channels (`list_connectors`), review posts (`list_posts`, `get_post`), summarize synced metrics (`post_analytics_summary`) and read the saved voice (`get_brand_voice`). Read-only access cannot save or sync.
-- **Same plans · write access:** Refresh one post’s metrics (`sync_post_analytics`), prepare a calendar and preview up to 10 new drafts (`prepare_social_strategy`), or preview one new draft (`schedule_post`). Starter requires supplied captions. Saving requires separate confirmation.
+- **No account or Free:** Write captions and plan a calendar in Claude from the brief. Nothing is saved to Athenous. Free accounts can connect hosted MCP with the same tools as Starter, and each request uses 2 of the 200 monthly AI credits.
+- **Every plan · read access:** Free and Starter include workspace reads and saved brand voice. Starter is limited to 100 requests a day. Check connected channels (`list_connectors`), review posts (`list_posts`, `get_post`), summarize synced metrics (`post_analytics_summary`) and read the saved voice (`get_brand_voice`). Read-only access cannot save or sync.
+- **Same plans · write access:** Refresh one post’s metrics (`sync_post_analytics`), prepare a calendar and preview up to 10 new drafts (`prepare_social_strategy`), or preview one new draft (`schedule_post`). Free and Starter require supplied captions. Saving requires separate confirmation.
 - **The API, Pro, Agency and Enterprise · write access only:** Generate captions for review (`generate_captions`) or replace the saved workspace voice after separate confirmation (`save_brand_voice`). Neither action creates a post.
 
 Preparation and preview save nothing. Show the exact text, destinations and optional times for each draft, or the exact brand voice fields to replace. Wait for explicit user confirmation in a new message. Only then return the one-time token to the same tool with unchanged arguments within 10 minutes. Get a fresh preview after a change or expiry. Report only returned draft IDs and identify any unsaved items.
