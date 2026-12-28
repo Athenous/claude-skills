@@ -4,7 +4,7 @@ description: "Finds creative patterns in ads or posts the user provides. Use whe
 compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
 metadata:
   author: Athenous
-  version: "1.2.2"
+  version: "1.2.3"
 ---
 
 # Creative analysis

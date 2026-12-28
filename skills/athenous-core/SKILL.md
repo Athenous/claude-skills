@@ -4,7 +4,7 @@ description: "Ground rules for working in a connected Athenous workspace through
 compatibility: "Shared rules for connected Athenous skills. Not a standalone user workflow. Athenous MCP is required only for workspace actions."
 metadata:
   author: Athenous
-  version: "1.2.2"
+  version: "1.2.3"
 ---
 
 # Athenous workspace rules
@@ -25,7 +25,7 @@ Use only the Athenous tools listed in this session, with their exact names and f
 
 ## If Athenous is not connected
 
-Say so in one sentence, then do the work from what the user provides: pasted posts, an export, or a brief. The user can sign in from the plugin's Athenous connector (`/mcp` in Claude Code). Connecting needs a Starter, API, Pro, Agency or Enterprise plan. Free accounts cannot connect, so do not send a Free user to sign in. If sign-in expired or failed, ask the user to reconnect. Do not retry a failed sign-in or plan error in a loop.
+Say so in one sentence, then do the work from what the user provides: pasted posts, an export, or a brief. The user can sign in from the plugin's Athenous connector (`/mcp` in Claude Code). Every plan can connect. On Free, each request uses 2 of the 200 monthly AI credits; when they run out, say so and continue without the connection. If sign-in expired or failed, ask the user to reconnect. Do not retry a failed sign-in or plan error in a loop.
 
 ## Saving drafts
 
