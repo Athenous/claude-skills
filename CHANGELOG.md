@@ -1,5 +1,10 @@
 # Changelog
 
+## Plugin 1.2.4 — 2026-12-28
+
+- A post can now be saved as a draft before any social account is connected. The skills used to stop there. They save these drafts one by one, and say that an account is needed only to schedule or publish.
+- Weekly plan: an empty workspace no longer stops the plan. It starts from the user's brief.
+
 ## Plugin 1.2.3 — 2026-12-28
 
 - The Free plan can now connect to Athenous. It has the same tools as Starter, and each request uses 2 of the 200 monthly AI credits. The skills, README and install guide no longer say it cannot.

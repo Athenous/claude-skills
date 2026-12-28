@@ -4,7 +4,7 @@ description: "Turns one announcement, article or offer into a coordinated sequen
 compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
 metadata:
   author: Athenous
-  version: "1.2.3"
+  version: "1.2.4"
 ---
 
 # Launch kit
@@ -14,7 +14,7 @@ Follow `../athenous-core/SKILL.md` for accounts, previews and saving.
 ## Steps
 
 1. **Write the spine** in three lines: what is launching, who it is for, the one benefit that matters, and the call to action with its link. Ask only if the date or link is missing.
-2. **Choose networks.** Use the ones the user named. Otherwise run `list_connectors` and propose the relevant connected ones.
+2. **Choose networks.** Use the ones the user named. Otherwise run `list_connectors` and propose the relevant connected ones. If none is connected, propose two that fit the audience.
 3. **Adapt for each network.** Read `get_brand_voice` first.
    - LinkedIn: a strong first line, short paragraphs, a point of view.
    - X: one idea. Offer a short thread only if the story needs it.
@@ -23,7 +23,7 @@ Follow `../athenous-core/SKILL.md` for accounts, previews and saving.
 4. **Build the sequence.** Teaser, launch, follow-up with proof or an answered question. Keep the launch post on the stated date and give every time a timezone.
 5. **Check consistency.** Product name, price, date, link and claims must be identical in every version. Vary the framing, not the facts.
 6. **Present the kit** in one table: step, network and account, text, asset needed, suggested time.
-7. **Save what the user approves**, in batches of up to 10. A post still missing its asset can be saved as a draft if the user wants it, with the gap named.
+7. **Save what the user approves**, in batches of up to 10 for connected accounts, or one by one without an account. A post still missing its asset can be saved as a draft if the user wants it, with the gap named.
 8. **Close** with the draft IDs, what was not saved, and one line: review and schedule them at https://app.athenous.io/post.
 
 ## Example
