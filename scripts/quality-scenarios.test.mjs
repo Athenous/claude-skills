@@ -44,6 +44,7 @@ test('3. Starter and Pro capabilities stay distinct', () => {
     assert.match(skill.text, /Starter/, skill.name);
     assert.match(skill.text, /API, Pro, Agency/, skill.name);
   }
+  for (const { name, text } of licensed) assert.doesNotMatch(text, /Free (accounts? )?cannot/i, name);
   assert.match(core, /Every plan can connect\. On Free, each request uses 2 of the 200 monthly AI credits/);
   assert.match(skillText('athenous-spy-workspace'), /Free, Starter and read-only connections can list saved analyses. They cannot analyze or save/);
   assert.match(skillText('athenous-campaign-check'), /list_campaigns/);
