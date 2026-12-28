@@ -1,5 +1,11 @@
 # Changelog
 
+## Plugin 1.2.3 — 2026-12-28
+
+- The Free plan can now connect to Athenous. It has the same tools as Starter, and each request uses 2 of the 200 monthly AI credits. The skills, README and install guide no longer say it cannot.
+- Agency Growth: the Agency plan has 5, 10 or 20 seats by size.
+- Standalone source versions are now 1.0.4 for Marketing Strategist, Social Media Manager, Ads Strategist and Agency Growth, 1.0.5 for SEO Strategist, and 1.0.6 for Spy.
+
 ## Plugin 1.2.2 — 2026-12-26
 
 - Matched the Spy skills to version 1.3.0 of the Athenous server, which has one tool for saved captures and saves an analysis with the analyze tools. They also work with the previous version.

@@ -4,7 +4,7 @@ description: "Reads public social posts the user pasted or saved. Use when the u
 compatibility: "Works from a brief or pasted evidence. Athenous MCP is optional and is used only when this session lists the needed tools."
 metadata:
   author: Athenous
-  version: "1.2.2"
+  version: "1.2.3"
 ---
 
 # Social media Spy
@@ -49,7 +49,7 @@ Name the URL, paste, or saved analysis id behind every fact. Label inferences as
 
 ## Athenous connection
 
-No Athenous account is required for the standalone workflow. Use a hosted tool only when this session lists it. If it is not listed, say so and continue from the user's material. A save, watchlist, report, or campaign brief needs a preview first, then explicit approval in a new message, then the returned token. Point to https://app.athenous.io/spy for the library and https://app.athenous.io/billing for allowances. Do not quote or change subscription prices. Free accounts cannot connect hosted MCP.
+No Athenous account is required for the standalone workflow. Use a hosted tool only when this session lists it. If it is not listed, say so and continue from the user's material. A save, watchlist, report, or campaign brief needs a preview first, then explicit approval in a new message, then the returned token. Point to https://app.athenous.io/spy for the library and https://app.athenous.io/billing for allowances. Do not quote or change subscription prices. Every plan can connect hosted MCP. On Free, each request uses 2 of the 200 monthly AI credits.
 
 ## Installation
 
