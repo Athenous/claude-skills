@@ -50,7 +50,7 @@ With Athenous connected:
 
 The plugin includes the hosted Athenous connector at `https://mcp.athenous.io/mcp`. Sign in when Claude asks, or type `/mcp` in Claude Code. You choose one workspace and approve what Claude can do. There is no API key to paste.
 
-Every plan can connect. On Free, each request uses 2 of the 200 monthly AI credits. Without an account, every skill still works on what you paste. Plans: [athenous.io/pricing](https://athenous.io/pricing/). App: [app.athenous.io](https://app.athenous.io).
+Every plan can connect. Free allows 50 requests a day. Without an account, every skill still works on what you paste. Plans: [athenous.io/pricing](https://athenous.io/pricing/). App: [app.athenous.io](https://app.athenous.io).
 
 ## What it can read, save and publish
 
