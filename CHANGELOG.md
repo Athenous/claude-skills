@@ -1,5 +1,10 @@
 # Changelog
 
+## Plugin 1.2.5 — 2026-12-29
+
+- Weekly plan: uses saved content plans, finds the days with nothing scheduled, and suggests times from the workspace's own results when there are enough posts.
+- Performance recap: reads one combined report with the best and weakest posts. When nothing was published, it says so and offers to plan the week.
+
 ## Plugin 1.2.4 — 2026-12-28
 
 - A post can now be saved as a draft before any social account is connected. The skills used to stop there. They save these drafts one by one, and say that an account is needed only to schedule or publish.

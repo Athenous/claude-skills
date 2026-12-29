@@ -4,7 +4,7 @@ description: "Ground rules for working in a connected Athenous workspace through
 compatibility: "Shared rules for connected Athenous skills. Not a standalone user workflow. Athenous MCP is required only for workspace actions."
 metadata:
   author: Athenous
-  version: "1.2.4"
+  version: "1.2.5"
 ---
 
 # Athenous workspace rules
@@ -13,7 +13,7 @@ metadata:
 
 Use only the Athenous tools listed in this session, with their exact names and fields. The list depends on the plan and the access the user approved.
 
-- **Read:** workspaces, connected accounts, posts, campaigns, synced analytics, saved brand voice, saved Spy analyses, Spy watchlists. Inbox reads only when inbox tools are listed.
+- **Read:** workspaces, connected accounts, posts, saved content plans, campaigns, synced analytics and performance reports, saved brand voice, saved Spy analyses, Spy watchlists. Inbox reads only when inbox tools are listed.
 - **Save:** new post drafts, after a preview and a separate confirmation. A listed `update_post_draft` can change an existing draft title or body after the same confirmation. Spy analysis saves, watchlist creates, reports, and campaign briefs also need a preview and a separate confirmation. Inbox notes and inbox item updates need confirmation when those tools are listed.
 - **Not available here:** publishing or queueing a post, launching or editing a campaign, changing a budget, or replying to an inbox message. A person does these in the Athenous app. Never say one of them happened. On some plans a tool that publishes an approved Meta campaign is listed. These skills never call it: send the user to Campaigns in Athenous.
 
