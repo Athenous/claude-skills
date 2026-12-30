@@ -1,6 +1,6 @@
 # Athenous for Claude
 
-Marketing skills for agencies and small teams: plan a strategy, draft posts, research competitors and review campaigns. They work from what you paste. Connect an Athenous account and Claude can also read your workspace and save drafts you approve.
+Marketing skills for agencies and small teams: plan a strategy, draft posts, research competitors and review campaigns. They work from what you paste. Connect an Athenous account and Claude can also read the chosen workspace and save drafts you approve.
 
 ## What you can ask
 
@@ -56,15 +56,16 @@ Every plan can connect. Free allows 50 requests a day. Without an account, every
 
 - **Reads:** posts, campaigns, connected accounts, synced results, brand voice and saved Spy research in the workspace you choose. If you allow it, inbox messages too.
 - **Saves, after you approve a preview:** post drafts, edits to a draft, brand voice, inbox notes, Spy analyses, watchlists, reports and briefs. Agency, API and Enterprise plans can also save campaign drafts.
+- **Syncs and drafts with AI:** analytics sync refreshes metrics from the connected network. Caption tools send the brief to Athenous, which can call an AI provider.
 - **Fetches:** when you ask for a page analysis, the Athenous server reads that public address.
 - **Publishes one thing only:** on Agency, API and Enterprise plans, the connector has a tool that publishes a Meta campaign, which can start ad spend. It works only after a person approves that exact campaign and allows publishing in Athenous. No skill in this plugin uses it.
-- **Cannot:** publish or delete a post, reply to a message, change a live budget, pay, or change who has access.
+- **Cannot:** publish or delete a post, reply to a message, change a live budget, pay, or change who has access. A person does those in Athenous.
 
-The skills never invent spend, ROAS, rankings or customer quotes. A missing number is reported as missing.
+The skills never invent spend, ROAS, rankings or customer quotes. A missing number is reported as missing. The tool-by-tool list is in [TOOLS.md](TOOLS.md).
 
 ## Privacy
 
-The plugin contains only text instructions. It runs no scripts and has no hooks. Its one connection is `mcp.athenous.io`, which gives no workspace data until you sign in. Athenous keeps what you save in your workspace, plus a log of requests. See the [privacy policy](https://athenous.io/privacy-policy/) and [terms](https://athenous.io/terms-of-service/).
+The plugin contains text instructions and the connector address. It runs no scripts and has no hooks. Workspace data is returned only after you sign in. Connecting sends the request to Athenous. Some tools then call a connected network or an AI provider. See the [privacy policy](https://athenous.io/privacy-policy/) and [terms](https://athenous.io/terms-of-service/).
 
 ## Install in Claude Code
 

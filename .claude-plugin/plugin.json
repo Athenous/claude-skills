@@ -1,8 +1,8 @@
 {
   "name": "athenous",
   "displayName": "Athenous",
-  "version": "1.2.6",
-  "description": "Marketing skills for agencies and small teams: strategy, SEO, social posts, ads and competitor research. They work from what you paste. Connect Athenous to also read your workspace and save drafts you approve.",
+  "version": "1.2.7",
+  "description": "Marketing skills for agencies and small teams. They work from what you paste. Connecting Athenous is optional and can read the chosen workspace and save drafts you approve.",
   "author": {
     "name": "Athenous",
     "url": "https://athenous.io"
@@ -14,7 +14,7 @@
   "termsOfServiceUrl": "https://athenous.io/terms-of-service/",
   "repository": "https://github.com/Athenous/claude-skills",
   "license": "CC-BY-4.0",
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "https://athenous.io/assets/athenous-logo-512x512.png",
   "keywords": [
     "marketing",
     "social-media",

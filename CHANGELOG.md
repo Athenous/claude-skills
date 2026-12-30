@@ -1,5 +1,9 @@
 # Changelog
 
+## Plugin 1.2.7 — 2026-12-29
+
+- Directory listing copy stays skills-first: skills work from what you paste, and connecting Athenous is optional. Connecting can read the workspace and save drafts you approve. A person publishes in Athenous. The icon is the public Athenous logo URL.
+
 ## Plugin 1.2.6 — 2026-12-29
 
 - On the Free plan, connected requests no longer use AI credits. The limit is 50 requests a day.
