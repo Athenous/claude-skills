@@ -14,10 +14,11 @@ Follow `../athenous-core/SKILL.md` for access and evidence. This skill is read-o
 ## Steps
 
 1. **Set the scope.** Platform, campaigns and period. With many campaigns, start with active ones that have the highest spend.
-2. **Read.** Use `list_campaigns`, then `get_campaign` for the ones in scope. `get_campaign` has status and schedule, not spend or budget. If `get_campaign_publications` is listed, use it for each published campaign's last-synced spend, clicks, conversions and currency, and check `last_synced_at` and any `metrics_error`. Use `get_campaign_platform_recommendations` for published Meta or Google campaigns, and label those as the platform's advice. If `sync_campaign_analytics` is listed and the numbers look old, offer to refresh them. Without spend from a tool, ask for the budget and an export; never estimate spend.
+2. **Read.** Use `list_campaigns`, then `get_campaign` for the ones in scope. `get_campaign` has status and schedule, not spend or budget. If `get_campaign_publications` is listed, use it for each published campaign's last-synced spend, clicks, conversions and currency, and check `last_synced_at` and any `metrics_error`. To find which ad set or ad is behind a result, use `list_ad_sets`, `list_ads` and `get_ad_results` when they are listed. No rows means no published results, not zero. Use `get_campaign_platform_recommendations` for published Meta or Google campaigns, and label those as the platform's advice. If `sync_campaign_analytics` is listed and the numbers look old, offer to refresh them. Without spend from a tool, ask for the budget and an export; never estimate spend.
 3. **Check each campaign.**
    - **Pacing:** spend against budget and the days elapsed. Show the calculation.
    - **Performance:** cost per result against this account's other campaigns with the same objective.
+   - **Budget rule:** if `check_budget_protection` is listed, say whether a rule watches spend. A rule that pauses a campaign in Athenous does not stop the ads on the ad network.
    - **Setup:** missing end date, overlapping audiences or duplicates, unclear names, no conversion goal.
    - **Message:** whether the ad matches current organic posts.
 4. **Report.**

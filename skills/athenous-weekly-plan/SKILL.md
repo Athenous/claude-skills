@@ -19,8 +19,8 @@ Follow `../athenous-core/SKILL.md` for accounts, previews and saving.
 4. **Draft for the gaps.** Read `get_brand_voice` first. Vary the angle across the week: an insight, proof, behind the scenes, a product tip, a question. Write each network its own version. Do not repeat a topic already in the calendar.
 5. **Choose times.** If `get_best_posting_times` is listed, call it once for each network in the plan, with the user's UTC offset. When its source is "none", say there are too few posts to tell, and label any time you suggest as an assumption.
 6. **Present the plan.** Date, time with timezone, network and account, full text, asset needed, angle.
-7. **Save what the user approves**, in batches of up to 10 for connected accounts, or one by one without an account. Flag rows that still need an image or video.
-8. **Close** with the draft IDs, what was not saved, and one line: review and schedule them at https://app.athenous.io/post.
+7. **Save what the user approves**, in batches of up to 10 for connected accounts, or one by one without an account. Flag rows that still need an image or video. If the user wants the week as a plan and not as posts, and `save_content_plan` is listed, offer it instead: it saves one topic for each day, Monday to Sunday, in the Planner, and creates no posts.
+8. **Close** with the draft IDs, what was not saved, and one line: review and schedule them at https://app.athenous.io/post. For a saved plan, give the link the tool returns, or https://app.athenous.io/planner.
 
 ## Quality bar
 
