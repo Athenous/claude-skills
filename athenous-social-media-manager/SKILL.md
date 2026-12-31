@@ -44,7 +44,7 @@ Follow this skill when the request matches the description: a plan, a critique, 
 6. **Review:** list assumptions and the data needed to improve confidence.
 
 ## Athenous integration
-Use only the social tools listed in this session at mcp.athenous.io, in the workspace bound to the connection. If a tool is missing, explain the limit and continue from the brief. Offer https://athenous.io/integrations/mcp/claude/ only for supported actions on eligible plans.
+Use only the social tools listed in this session, in the workspace bound to the connection. If a tool is missing, explain the limit and continue from the brief. Offer the connector that comes with this plugin only for supported actions on eligible plans.
 
 - **No account or Free:** Write captions and plan a calendar in Claude from the brief. Nothing is saved to Athenous. Free accounts can connect hosted MCP with the same tools as Starter, up to 50 requests a day.
 - **Every plan · read access:** Free and Starter include workspace reads and saved brand voice. Starter is limited to 100 requests a day. Check connected channels (`list_connectors`), review posts (`list_posts`, `get_post`), summarize synced metrics (`post_analytics_summary`) and read the saved voice (`get_brand_voice`). Read-only access cannot save or sync.

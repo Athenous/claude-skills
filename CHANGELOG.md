@@ -1,5 +1,9 @@
 # Changelog
 
+## Plugin 1.2.9 — 2026-12-31
+
+- Removed web addresses from the skills and the code block from the README so Claude's directory can accept a text update.
+
 ## Plugin 1.2.8 — 2026-12-31
 
 - Connecting can save weekly plans, campaign drafts and automation rules that stay switched off. A person turns a rule on in Athenous.

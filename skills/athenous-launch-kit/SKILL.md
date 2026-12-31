@@ -24,7 +24,7 @@ Follow `../athenous-core/SKILL.md` for accounts, previews and saving.
 5. **Check consistency.** Product name, price, date, link and claims must be identical in every version. Vary the framing, not the facts.
 6. **Present the kit** in one table: step, network and account, text, asset needed, suggested time.
 7. **Save what the user approves**, in batches of up to 10 for connected accounts, or one by one without an account. A post still missing its asset can be saved as a draft if the user wants it, with the gap named.
-8. **Close** with the draft IDs, what was not saved, and one line: review and schedule them at https://app.athenous.io/post.
+8. **Close** with the draft IDs, what was not saved, and one line: review and schedule them in Athenous.
 
 ## Example
 

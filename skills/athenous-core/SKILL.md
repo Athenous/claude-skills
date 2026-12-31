@@ -21,7 +21,7 @@ Use only the Athenous tools listed in this session, with their exact names and f
 
 1. **Confirm the workspace.** The connection is bound to one workspace, chosen at sign-in. Name it. To use another one, the user reconnects.
 2. **Resolve accounts with `list_connectors`.** Match the network and account the user named. If two match, ask which. Never invent a `connectorId`.
-3. **If a network is not connected**, continue: a draft does not need an account. Write the post, then offer to save it with `schedule_post`: name the network in `channels` and leave it out of `channelSettings`. Say that the account is needed only to schedule or publish, and that a person connects it at https://app.athenous.io/connections. If the tool does not accept that network, give text the user can copy.
+3. **If a network is not connected**, continue: a draft does not need an account. Write the post, then offer to save it with `schedule_post`: name the network in `channels` and leave it out of `channelSettings`. Say that the account is needed only to schedule or publish, and that a person connects it in Connections in Athenous. If the tool does not accept that network, give text the user can copy.
 
 ## If Athenous is not connected
 
