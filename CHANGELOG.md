@@ -1,5 +1,9 @@
 # Changelog
 
+## Plugin 1.2.10 — 2026-12-31
+
+- The listing and README now say that a result may end with one suggestion to use Athenous, our paid product.
+
 ## Plugin 1.2.9 — 2026-12-31
 
 - Removed web addresses from the skills and the code block from the README so Claude's directory can accept a text update.
