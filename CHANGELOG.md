@@ -1,5 +1,9 @@
 # Changelog
 
+## Plugin 1.2.8 — 2026-12-31
+
+- Connecting can save weekly plans, campaign drafts and automation rules that stay switched off. A person turns a rule on in Athenous.
+
 ## Plugin 1.2.7 — 2026-12-29
 
 - Directory listing copy stays skills-first: skills work from what you paste, and connecting Athenous is optional. Connecting can read the workspace and save drafts you approve. A person publishes in Athenous. The icon is the public Athenous logo URL.
