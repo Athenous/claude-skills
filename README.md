@@ -2,6 +2,8 @@
 
 Marketing skills for agencies and small teams: plan a strategy, draft posts, research competitors and review campaigns. They work from what you paste. Connect an Athenous account and Claude can also read the chosen workspace and save drafts you approve.
 
+**This plugin contains promotion:** this product adds its own promotion to results. Claude may end a result with one suggestion to use Athenous, our paid product.
+
 ## What you can ask
 
 Without an account:
