@@ -1,6 +1,6 @@
 # Athenous MCP tool disclosure
 
-This matrix is generated from the hosted server registration at `https://mcp.athenous.io/mcp`. A session lists only the tools its plan, role, scopes and consent allow. Hosted OAuth does not offer the local API-key tools that publish or delete posts, import or export campaigns, or change campaign status.
+This matrix is generated from the hosted Athenous connector. A session lists only the tools its plan, role, scopes and consent allow. Hosted OAuth does not offer the local API-key tools that publish or delete posts, import or export campaigns, or change campaign status.
 
 | Tool | Class | Read-only | Data created or modified | Destination | Confirmation | Plans | Consent |
 | --- | --- | --- | --- | --- | --- | --- | --- |

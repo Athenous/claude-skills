@@ -48,7 +48,7 @@ With Athenous connected:
 
 ## Connect Athenous (optional)
 
-The plugin includes the hosted Athenous connector at `https://mcp.athenous.io/mcp`. Sign in when Claude asks, or type `/mcp` in Claude Code. You choose one workspace and approve what Claude can do. There is no API key to paste.
+The plugin includes the hosted Athenous connector ([mcp.athenous.io/mcp](https://mcp.athenous.io/mcp)). Sign in when Claude asks, or type `/mcp` in Claude Code. You choose one workspace and approve what Claude can do. There is no API key to paste.
 
 Every plan can connect. Free allows 50 requests a day. Without an account, every skill still works on what you paste. Plans: [athenous.io/pricing](https://athenous.io/pricing/). App: [app.athenous.io](https://app.athenous.io).
 
@@ -67,12 +67,9 @@ The skills never invent spend, ROAS, rankings or customer quotes. A missing numb
 
 The plugin contains text instructions and the connector address. It runs no scripts and has no hooks. Workspace data is returned only after you sign in. Connecting sends the request to Athenous. Some tools then call a connected network or an AI provider. See the [privacy policy](https://athenous.io/privacy-policy/) and [terms](https://athenous.io/terms-of-service/).
 
-## Install in Claude Code
+## Add it to Claude
 
-```bash
-/plugin marketplace add Athenous/claude-skills
-/plugin install athenous@athenous
-```
+In Claude, open Plugins and search for "Athenous". In Claude Code, add the Athenous marketplace, then install the Athenous plugin.
 
 For ChatGPT, Cursor, Gemini or a single skill, see the [install guide](https://github.com/Athenous/claude-skills/blob/development/docs/install.md). For help, write to us at [athenous.io/contact](https://athenous.io/contact/).
 
