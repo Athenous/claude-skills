@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- When a finished post is meant for several networks, the skills can offer once to prepare a version for each connected network. They reuse the text already written and save one draft with a caption for each network, after the user approves the preview. Nothing is published.
+
 ## Plugin 1.2.10 — 2026-12-31
 
 - The listing and README now say that a result may end with one suggestion to use Athenous, our paid product.
