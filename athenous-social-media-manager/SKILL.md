@@ -74,7 +74,7 @@ Write within the limit from the first version. Count the title, links and hashta
 - TikTok: video caption 2,200. Photo title 90, photo description 4,000.
 - YouTube: title 100, description 5,000, neither with < or >.
 - Pinterest: title 100, description 800.
-- Bluesky 300. Mastodon 500 by default, a link counts as 23. Discord 2,000. Telegram and WhatsApp 4,096, or 1,024 as the caption of a photo or video.
+- Bluesky 300. Mastodon 500 by default, a link counts as 23. Discord 2,000. Telegram bots and the WhatsApp Business API: 4,096, or 1,024 as the caption of a photo or video.
 - Facebook, Reddit and others: these limits are not confirmed here. Check the network before relying on a number.
 
 ## Output format
