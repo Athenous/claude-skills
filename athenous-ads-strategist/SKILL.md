@@ -64,6 +64,19 @@ When a hosted tool is in this session:
 - Available source data and access scope
 - Budget, constraints, and approval requirements
 
+## Ad text limits
+
+Write within the limit from the first version. Never cut a sentence to fit: rewrite it, and give the length of each headline and text.
+
+- Google Ads responsive search: headline 30, with 3 to 15 of them; description 90, with 2 to 4. Performance Max adds a long headline of 90. A Chinese, Japanese or Korean character counts as 2.
+- Microsoft Advertising responsive search: headline 30, description 90.
+- Facebook and Instagram feed: no maximum is stated. Meta recommends 50 to 150 characters of primary text and a headline of about 27.
+- LinkedIn single image: introductory text up to 3,000, with about 150 recommended. Lead generation headline up to 200, with 70 recommended.
+- TikTok in-feed: keep the caption within 100 characters, or 50 in Chinese, Japanese or Korean, so that it is not covered.
+- Pinterest: title 100, description 800. Snapchat: headline 34. Quora: headline 65, text 105. Spotify: advertiser name 25, tagline 40.
+- X: post text 280, a link counts as 23.
+- Other networks: check their current specification before giving a number.
+
 ## Output format
 1. Executive summary
 2. Evidence and findings

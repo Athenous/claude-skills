@@ -63,6 +63,20 @@ A saved draft is not a published post. Even with a time, it is not queued. When 
 - Available source data and access scope
 - Budget, constraints, and approval requirements
 
+## Platform text limits
+
+Write within the limit from the first version. Count the title, links and hashtags. Never cut a sentence to fit: rewrite it, and say the length of each version.
+
+- X: 280. A link counts as 23, an emoji or a Chinese, Japanese or Korean character as 2.
+- Threads: 500. An emoji counts as its number of bytes, usually 4.
+- LinkedIn: 3,000. Poll question 140, each poll option 30.
+- Instagram: 2,200, with up to 30 hashtags and 20 @ tags.
+- TikTok: video caption 2,200. Photo title 90, photo description 4,000.
+- YouTube: title 100, description 5,000, neither with < or >.
+- Pinterest: title 100, description 800.
+- Bluesky 300. Mastodon 500 by default, a link counts as 23. Discord 2,000. Telegram and WhatsApp 4,096, or 1,024 as the caption of a photo or video.
+- Facebook, Reddit and others: these limits are not confirmed here. Check the network before relying on a number.
+
 ## Output format
 1. Executive summary
 2. Evidence and findings
