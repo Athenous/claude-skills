@@ -29,6 +29,16 @@ Turns saved Spy research into an original campaign brief. Use when the user want
 4. Keep competitor headlines and CTAs in the research section. Recommended copy stays original.
 5. Hand the brief to the user. A person still publishes or launches in the app.
 
+## Campaign and ad rules
+
+- Objective: the business result wanted, not the easiest number. For sales or sign-ups, do not choose traffic or awareness.
+- Audience: one clear audience for each ad set, described by need and situation. Start broad enough to learn. LinkedIn suggests 50,000 members or more.
+- Budget: show the sum. Meta and TikTok need about 50 results a week for each ad set to learn, so daily budget = expected cost of one result x 50 / 7. When the budget is lower, use fewer ad sets or a result that happens more often. The user decides the amount.
+- Headline: the main benefit or the offer, in the words people search or say. On search ads, include the keyword.
+- Main text: the problem, what changes, then the proof or the offer. The landing page shows the same offer.
+- Write at least three ads with different angles, such as the problem, the result and the proof. Changing a few words is not a different angle.
+- Use only facts, prices, numbers, quotes and deadlines the user or a tool gave. Never promise a result.
+
 ## Ad text limits
 
 Write within the limit from the first version. Never cut a sentence to fit: rewrite it, and give the length of each headline and text.

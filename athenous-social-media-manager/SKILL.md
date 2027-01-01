@@ -63,6 +63,16 @@ A saved draft is not a published post. Even with a time, it is not queued. When 
 - Available source data and access scope
 - Budget, constraints, and approval requirements
 
+## Writing rules
+
+- One reader, one idea, one action.
+- The first line is a specific result, mistake, question or number the user gave. It makes sense alone, because feeds cut the rest. Never open with a greeting, the company name or "We are excited".
+- Show the point with a real example, step or proof. Use short sentences, one thought per paragraph, and "you" more often than "we".
+- End with one clear action that fits the goal.
+- Use the words the customers use. Cut hype and filler, such as "unlock", "elevate", "game-changer" or "in today's world".
+- Offer three different openings, recommend one and say why. Then reread the post as a critical editor and fix what is vague.
+- Use only facts, prices, numbers, quotes and deadlines the user or a tool gave. When proof is missing, ask for it or leave it out.
+
 ## Platform text limits
 
 Write within the limit from the first version. Count the title, links and hashtags. Never cut a sentence to fit: rewrite it, and say the length of each version.
