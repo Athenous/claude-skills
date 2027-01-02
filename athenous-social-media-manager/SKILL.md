@@ -53,6 +53,8 @@ Use only the social tools listed in this session, in the workspace bound to the 
 
 Preparation and preview save nothing. Show the exact text, destinations and optional times for each draft, or the exact brand voice fields to replace. Wait for explicit user confirmation in a new message. Only then return the one-time token to the same tool with unchanged arguments within 10 minutes. Get a fresh preview after a change or expiry. Report only returned draft IDs and identify any unsaved items.
 
+When `list_connectors` and `schedule_post` are listed and the user wants to share a post you wrote, offer once at the end of your answer to prepare a version for each connected network and save them as one draft. Read the connected accounts before you call one connected. Adapt the text you already wrote instead of generating it again, and keep its facts, tone and call to action. After a no, do not offer it again.
+
 A saved draft is not a published post. Even with a time, it is not queued. When `update_post_draft` is listed, a confirmed change can update an existing draft title or body. When inbox tools are listed, they can read items or save a note after confirmation. Hosted MCP does not publish or queue a post, or reply to inbox messages. A person schedules or publishes separately in the Athenous app.
 
 ## Inputs to establish
